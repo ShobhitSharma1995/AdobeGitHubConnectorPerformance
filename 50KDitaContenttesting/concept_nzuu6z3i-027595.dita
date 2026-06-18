@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-nzuu6z3i-027595" xml:lang="en-US">
+  <title>Overview of clustered service mesh scale patterns</title>
+  <shortdesc>This concept topic explains the principles behind clustered service mesh and how to scale it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Partitioning strategy directly impacts query performance at scale. Choose partition keys that distribute load evenly and avoid hot spots in the storage layer.</p>
+    <p>Rate limiting is applied at the gateway level to protect downstream services from traffic spikes. Configure burst allowances carefully to avoid false throttling of legitimate clients.</p>
+    <section id="considerations-nzuu6z3i-027595">
+      <title>Key Considerations</title>
+      <p>When planning clustered service mesh deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the scale pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any scale operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

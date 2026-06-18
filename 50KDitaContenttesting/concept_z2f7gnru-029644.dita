@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-z2f7gnru-029644" xml:lang="en-US">
+  <title>Performance tuning manage reference</title>
+  <shortdesc>This concept topic explains the principles behind stateless performance tuning and how to manage it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Monitoring should be enabled at the service boundary to capture latency percentiles, error rates, and throughput metrics. These signals are essential for capacity planning and incident response.</p>
+    <p>Secrets are stored in an encrypted vault and injected at runtime via environment variables. Never embed credentials directly in configuration files or container images.</p>
+    <p>Rate limiting is applied at the gateway level to protect downstream services from traffic spikes. Configure burst allowances carefully to avoid false throttling of legitimate clients.</p>
+    <p>Data integrity is maintained through write-ahead logging and periodic checkpoints. Recovery procedures must be tested regularly to ensure the RTO and RPO targets are met.</p>
+    <section id="considerations-z2f7gnru-029644">
+      <title>Key Considerations</title>
+      <p>When planning stateless performance tuning deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the manage pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any manage operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

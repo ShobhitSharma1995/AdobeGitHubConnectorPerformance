@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-ngcngie3-038500" xml:lang="en-US">
+  <title>Rate limiting upgrade reference</title>
+  <shortdesc>This concept topic explains the principles behind real-time rate limiting and how to upgrade it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Schema changes follow a backward-compatible evolution policy. Additive changes are deployed independently; breaking changes require coordinated versioning across all consumers.</p>
+    <p>Secrets are stored in an encrypted vault and injected at runtime via environment variables. Never embed credentials directly in configuration files or container images.</p>
+    <p>Data integrity is maintained through write-ahead logging and periodic checkpoints. Recovery procedures must be tested regularly to ensure the RTO and RPO targets are met.</p>
+    <section id="considerations-ngcngie3-038500">
+      <title>Key Considerations</title>
+      <p>When planning real-time rate limiting deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the upgrade pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any upgrade operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

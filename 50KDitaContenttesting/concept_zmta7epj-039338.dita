@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-zmta7epj-039338" xml:lang="en-US">
+  <title>Overview of asynchronous container orchestration deploy patterns</title>
+  <shortdesc>This concept topic explains the principles behind asynchronous container orchestration and how to deploy it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>The configuration requires careful attention to resource limits and timeout values. Incorrect settings may lead to degraded throughput or connection pool exhaustion under sustained load conditions.</p>
+    <p>Schema changes follow a backward-compatible evolution policy. Additive changes are deployed independently; breaking changes require coordinated versioning across all consumers.</p>
+    <section id="considerations-zmta7epj-039338">
+      <title>Key Considerations</title>
+      <p>When planning asynchronous container orchestration deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the deploy pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any deploy operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

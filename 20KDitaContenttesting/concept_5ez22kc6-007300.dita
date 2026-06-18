@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-5ez22kc6-007300" xml:lang="en-US">
+  <title>Encrypted CI/CD pipelines validate guide</title>
+  <shortdesc>This concept topic explains the principles behind encrypted CI/CD pipelines and how to validate it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Schema changes follow a backward-compatible evolution policy. Additive changes are deployed independently; breaking changes require coordinated versioning across all consumers.</p>
+  </conbody>
+</concept>

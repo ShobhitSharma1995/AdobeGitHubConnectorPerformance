@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-xvm7cqz7-016232" xml:lang="en-US">
+  <title>Upgrade scalable network security systems</title>
+  <shortdesc>This concept topic explains the principles behind scalable network security and how to upgrade it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Schema changes follow a backward-compatible evolution policy. Additive changes are deployed independently; breaking changes require coordinated versioning across all consumers.</p>
+  </conbody>
+</concept>

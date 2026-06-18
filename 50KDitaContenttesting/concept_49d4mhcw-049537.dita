@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-49d4mhcw-049537" xml:lang="en-US">
+  <title>Load balancing provision reference</title>
+  <shortdesc>This concept topic explains the principles behind resilient load balancing and how to provision it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Authentication tokens are short-lived and must be refreshed before expiry. Implement a background refresh mechanism to avoid disruption during peak traffic windows.</p>
+  </conbody>
+</concept>

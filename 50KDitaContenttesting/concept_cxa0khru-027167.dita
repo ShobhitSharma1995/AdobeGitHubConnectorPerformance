@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-cxa0khru-027167" xml:lang="en-US">
+  <title>Api integration monitor reference</title>
+  <shortdesc>This concept topic explains the principles behind encrypted API integration and how to monitor it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Secrets are stored in an encrypted vault and injected at runtime via environment variables. Never embed credentials directly in configuration files or container images.</p>
+    <p>Monitoring should be enabled at the service boundary to capture latency percentiles, error rates, and throughput metrics. These signals are essential for capacity planning and incident response.</p>
+    <p>Health checks are registered at startup and polled every thirty seconds. A failing health check triggers automatic removal from the load balancer pool and alerts the on-call engineer.</p>
+    <section id="considerations-cxa0khru-027167">
+      <title>Key Considerations</title>
+      <p>When planning encrypted API integration deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the monitor pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any monitor operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

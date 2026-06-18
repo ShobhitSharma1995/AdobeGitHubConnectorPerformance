@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-remad7wu-012764" xml:lang="en-US">
+  <title>Overview of real-time CI/CD pipelines integrate patterns</title>
+  <shortdesc>This concept topic explains the principles behind real-time CI/CD pipelines and how to integrate it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Monitoring should be enabled at the service boundary to capture latency percentiles, error rates, and throughput metrics. These signals are essential for capacity planning and incident response.</p>
+    <p>This component provides a robust mechanism for handling large-scale data operations across distributed environments. It ensures consistency and reliability through well-defined transactional boundaries and retry semantics.</p>
+    <p>Rate limiting is applied at the gateway level to protect downstream services from traffic spikes. Configure burst allowances carefully to avoid false throttling of legitimate clients.</p>
+    <section id="considerations-remad7wu-012764">
+      <title>Key Considerations</title>
+      <p>When planning real-time CI/CD pipelines deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the integrate pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any integrate operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

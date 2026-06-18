@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-bp2rcf47-019087" xml:lang="en-US">
+  <title>Manage fault-tolerant database indexing</title>
+  <shortdesc>Follow these steps to manage the fault-tolerant database indexing component in your environment.</shortdesc>
+  <taskbody>
+    <steps>
+      <step><cmd>Run a connectivity test to confirm the endpoint is reachable.</cmd></step>
+      <step><cmd>Check the audit log to confirm the action was recorded correctly.</cmd></step>
+      <step><cmd>Navigate to the configuration panel and select the target environment.</cmd></step>
+    </steps>
+  </taskbody>
+</task>

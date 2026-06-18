@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-l9nho08o-033024" xml:lang="en-US">
+  <title>Overview of event-driven disaster recovery configure patterns</title>
+  <shortdesc>This concept topic explains the principles behind event-driven disaster recovery and how to configure it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>This component provides a robust mechanism for handling large-scale data operations across distributed environments. It ensures consistency and reliability through well-defined transactional boundaries and retry semantics.</p>
+  </conbody>
+</concept>

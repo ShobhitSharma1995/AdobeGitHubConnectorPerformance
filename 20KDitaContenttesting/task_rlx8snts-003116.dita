@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-rlx8snts-003116" xml:lang="en-US">
+  <title>Provision distributed message queuing</title>
+  <shortdesc>Follow these steps to provision the distributed message queuing component in your environment.</shortdesc>
+  <taskbody>
+    <steps>
+      <step><cmd>Review the summary and click <uicontrol>Apply</uicontrol> to save changes.</cmd></step>
+      <step><cmd>Log in to the administration console using your credentials.</cmd></step>
+      <step><cmd>Navigate to the configuration panel and select the target environment.</cmd></step>
+    </steps>
+  </taskbody>
+</task>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-o1pg5fsz-044994" xml:lang="en-US">
+  <title>Overview of event-driven cloud infrastructure troubleshoot patterns</title>
+  <shortdesc>This concept topic explains the principles behind event-driven cloud infrastructure and how to troubleshoot it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Partitioning strategy directly impacts query performance at scale. Choose partition keys that distribute load evenly and avoid hot spots in the storage layer.</p>
+    <p>Data integrity is maintained through write-ahead logging and periodic checkpoints. Recovery procedures must be tested regularly to ensure the RTO and RPO targets are met.</p>
+    <p>Rate limiting is applied at the gateway level to protect downstream services from traffic spikes. Configure burst allowances carefully to avoid false throttling of legitimate clients.</p>
+    <section id="considerations-o1pg5fsz-044994">
+      <title>Key Considerations</title>
+      <p>When planning event-driven cloud infrastructure deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the troubleshoot pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any troubleshoot operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

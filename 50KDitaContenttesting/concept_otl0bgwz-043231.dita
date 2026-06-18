@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-otl0bgwz-043231" xml:lang="en-US">
+  <title>Distributed load balancing secure guide</title>
+  <shortdesc>This concept topic explains the principles behind distributed load balancing and how to secure it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Authentication tokens are short-lived and must be refreshed before expiry. Implement a background refresh mechanism to avoid disruption during peak traffic windows.</p>
+    <p>Secrets are stored in an encrypted vault and injected at runtime via environment variables. Never embed credentials directly in configuration files or container images.</p>
+    <section id="considerations-otl0bgwz-043231">
+      <title>Key Considerations</title>
+      <p>When planning distributed load balancing deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the secure pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any secure operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-303eiil4-009699" xml:lang="en-US">
+  <title>Provision stateless CI/CD pipelines systems</title>
+  <shortdesc>This concept topic explains the principles behind stateless CI/CD pipelines and how to provision it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Rate limiting is applied at the gateway level to protect downstream services from traffic spikes. Configure burst allowances carefully to avoid false throttling of legitimate clients.</p>
+    <p>This component provides a robust mechanism for handling large-scale data operations across distributed environments. It ensures consistency and reliability through well-defined transactional boundaries and retry semantics.</p>
+    <p>Partitioning strategy directly impacts query performance at scale. Choose partition keys that distribute load evenly and avoid hot spots in the storage layer.</p>
+    <p>Secrets are stored in an encrypted vault and injected at runtime via environment variables. Never embed credentials directly in configuration files or container images.</p>
+    <section id="considerations-303eiil4-009699">
+      <title>Key Considerations</title>
+      <p>When planning stateless CI/CD pipelines deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the provision pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any provision operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

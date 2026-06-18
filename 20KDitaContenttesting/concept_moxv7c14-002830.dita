@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-moxv7c14-002830" xml:lang="en-US">
+  <title>How to deploy fault-tolerant cloud infrastructure</title>
+  <shortdesc>This concept topic explains the principles behind fault-tolerant cloud infrastructure and how to deploy it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>This component provides a robust mechanism for handling large-scale data operations across distributed environments. It ensures consistency and reliability through well-defined transactional boundaries and retry semantics.</p>
+    <p>Rate limiting is applied at the gateway level to protect downstream services from traffic spikes. Configure burst allowances carefully to avoid false throttling of legitimate clients.</p>
+    <p>Data integrity is maintained through write-ahead logging and periodic checkpoints. Recovery procedures must be tested regularly to ensure the RTO and RPO targets are met.</p>
+    <section id="considerations-moxv7c14-002830">
+      <title>Key Considerations</title>
+      <p>When planning fault-tolerant cloud infrastructure deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the deploy pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any deploy operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

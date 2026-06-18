@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-lsdl0ohv-047929" xml:lang="en-US">
+  <title>How to integrate encrypted container orchestration</title>
+  <shortdesc>This concept topic explains the principles behind encrypted container orchestration and how to integrate it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Rate limiting is applied at the gateway level to protect downstream services from traffic spikes. Configure burst allowances carefully to avoid false throttling of legitimate clients.</p>
+    <p>Authentication tokens are short-lived and must be refreshed before expiry. Implement a background refresh mechanism to avoid disruption during peak traffic windows.</p>
+    <p>Partitioning strategy directly impacts query performance at scale. Choose partition keys that distribute load evenly and avoid hot spots in the storage layer.</p>
+    <section id="considerations-lsdl0ohv-047929">
+      <title>Key Considerations</title>
+      <p>When planning encrypted container orchestration deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the integrate pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any integrate operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-7gpq06m4-043876" xml:lang="en-US">
+  <title>Resilient cache invalidation upgrade guide</title>
+  <shortdesc>This concept topic explains the principles behind resilient cache invalidation and how to upgrade it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>The configuration requires careful attention to resource limits and timeout values. Incorrect settings may lead to degraded throughput or connection pool exhaustion under sustained load conditions.</p>
+    <p>Data integrity is maintained through write-ahead logging and periodic checkpoints. Recovery procedures must be tested regularly to ensure the RTO and RPO targets are met.</p>
+    <p>Monitoring should be enabled at the service boundary to capture latency percentiles, error rates, and throughput metrics. These signals are essential for capacity planning and incident response.</p>
+    <p>Authentication tokens are short-lived and must be refreshed before expiry. Implement a background refresh mechanism to avoid disruption during peak traffic windows.</p>
+    <section id="considerations-7gpq06m4-043876">
+      <title>Key Considerations</title>
+      <p>When planning resilient cache invalidation deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the upgrade pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any upgrade operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

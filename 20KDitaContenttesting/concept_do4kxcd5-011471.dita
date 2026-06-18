@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-do4kxcd5-011471" xml:lang="en-US">
+  <title>How to manage stateless schema evolution</title>
+  <shortdesc>This concept topic explains the principles behind stateless schema evolution and how to manage it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>The configuration requires careful attention to resource limits and timeout values. Incorrect settings may lead to degraded throughput or connection pool exhaustion under sustained load conditions.</p>
+  </conbody>
+</concept>

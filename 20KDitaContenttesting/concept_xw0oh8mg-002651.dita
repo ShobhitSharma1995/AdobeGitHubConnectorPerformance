@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-xw0oh8mg-002651" xml:lang="en-US">
+  <title>Overview of clustered rate limiting upgrade patterns</title>
+  <shortdesc>This concept topic explains the principles behind clustered rate limiting and how to upgrade it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>The configuration requires careful attention to resource limits and timeout values. Incorrect settings may lead to degraded throughput or connection pool exhaustion under sustained load conditions.</p>
+  </conbody>
+</concept>

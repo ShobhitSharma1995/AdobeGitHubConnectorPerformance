@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-8ztr47j9-019985" xml:lang="en-US">
+  <title>Validate real-time observability systems</title>
+  <shortdesc>This concept topic explains the principles behind real-time observability and how to validate it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>The configuration requires careful attention to resource limits and timeout values. Incorrect settings may lead to degraded throughput or connection pool exhaustion under sustained load conditions.</p>
+  </conbody>
+</concept>

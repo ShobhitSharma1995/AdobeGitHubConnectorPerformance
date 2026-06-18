@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-effamil4-009257" xml:lang="en-US">
+  <title>How to audit containerized CI/CD pipelines</title>
+  <shortdesc>This concept topic explains the principles behind containerized CI/CD pipelines and how to audit it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Data integrity is maintained through write-ahead logging and periodic checkpoints. Recovery procedures must be tested regularly to ensure the RTO and RPO targets are met.</p>
+  </conbody>
+</concept>

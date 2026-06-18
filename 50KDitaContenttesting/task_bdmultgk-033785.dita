@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-bdmultgk-033785" xml:lang="en-US">
+  <title>Analyze resilient database indexing</title>
+  <shortdesc>Follow these steps to analyze the resilient database indexing component in your environment.</shortdesc>
+  <taskbody>
+    <steps>
+      <step><cmd>Enter the required parameters in the fields provided.</cmd></step>
+      <step><cmd>Click <uicontrol>Add</uicontrol> to open the new resource dialog.</cmd></step>
+      <step><cmd>Navigate to the configuration panel and select the target environment.</cmd></step>
+    </steps>
+  </taskbody>
+</task>

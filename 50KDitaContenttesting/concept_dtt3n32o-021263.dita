@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-dtt3n32o-021263" xml:lang="en-US">
+  <title>Upgrade idempotent rate limiting systems</title>
+  <shortdesc>This concept topic explains the principles behind idempotent rate limiting and how to upgrade it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Monitoring should be enabled at the service boundary to capture latency percentiles, error rates, and throughput metrics. These signals are essential for capacity planning and incident response.</p>
+  </conbody>
+</concept>

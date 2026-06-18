@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-o4jgz30x-004213" xml:lang="en-US">
+  <title>Migrate real-time cloud infrastructure</title>
+  <shortdesc>Follow these steps to migrate the real-time cloud infrastructure component in your environment.</shortdesc>
+  <taskbody>
+    <steps>
+      <step><cmd>Verify the operation completed successfully by checking the status indicator.</cmd></step>
+      <step><cmd>Click <uicontrol>Add</uicontrol> to open the new resource dialog.</cmd></step>
+      <step><cmd>Log in to the administration console using your credentials.</cmd></step>
+    </steps>
+  </taskbody>
+</task>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-55rako1w-000768" xml:lang="en-US">
+  <title>Troubleshoot serverless disaster recovery</title>
+  <shortdesc>Follow these steps to troubleshoot the serverless disaster recovery component in your environment.</shortdesc>
+  <taskbody>
+    <steps>
+      <step><cmd>Save the configuration file and restart the service to apply updates.</cmd></step>
+      <step><cmd>Review the summary and click <uicontrol>Apply</uicontrol> to save changes.</cmd></step>
+      <step><cmd>Navigate to the configuration panel and select the target environment.</cmd></step>
+    </steps>
+  </taskbody>
+</task>

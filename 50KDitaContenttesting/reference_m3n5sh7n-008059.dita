@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="ref-m3n5sh7n-008059" xml:lang="en-US">
+  <title>High-availability microservices — restore parameters</title>
+  <shortdesc>Reference for the configuration parameters used when you restore a high-availability microservices deployment.</shortdesc>
+  <refbody>
+    <table>
+      <tgroup cols="3">
+        <colspec colname="param"/>
+        <colspec colname="default"/>
+        <colspec colname="desc"/>
+        <thead>
+          <row>
+            <entry>Parameter</entry>
+            <entry>Default</entry>
+            <entry>Description</entry>
+          </row>
+        </thead>
+        <tbody>
+        <row>
+          <entry>Log Level</entry>
+          <entry>INFO</entry>
+          <entry>Verbosity of the service log output.</entry>
+        </row>
+        <row>
+          <entry>Connection Timeout</entry>
+          <entry>30s</entry>
+          <entry>Maximum wait time before a connection attempt fails.</entry>
+        </row>
+        <row>
+          <entry>Idle Timeout</entry>
+          <entry>600s</entry>
+          <entry>Duration before an idle connection is released.</entry>
+        </row>
+        <row>
+          <entry>Batch Size</entry>
+          <entry>500</entry>
+          <entry>Number of records processed per transaction.</entry>
+        </row>
+        <row>
+          <entry>Retry Limit</entry>
+          <entry>3</entry>
+          <entry>Number of retry attempts before the operation is aborted.</entry>
+        </row>
+        <row>
+          <entry>Cache TTL</entry>
+          <entry>300s</entry>
+          <entry>Time-to-live for cached responses before re-validation.</entry>
+        </row>
+        <row>
+          <entry>Max Pool Size</entry>
+          <entry>50</entry>
+          <entry>Upper bound on concurrent database connections.</entry>
+        </row>
+        <row>
+          <entry>Sync Interval</entry>
+          <entry>60s</entry>
+          <entry>Frequency of background synchronization jobs.</entry>
+        </row>
+        </tbody>
+      </tgroup>
+    </table>
+  <section id="notes-m3n5sh7n-008059">
+    <title>Usage Notes</title>
+    <p>All parameters are case-sensitive. Changes take effect after the service is restarted. Consult the microservices administrator guide for environment-specific override instructions.</p>
+  </section>
+  </refbody>
+</reference>

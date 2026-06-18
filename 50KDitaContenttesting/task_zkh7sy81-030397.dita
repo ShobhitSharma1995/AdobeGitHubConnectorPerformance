@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-zkh7sy81-030397" xml:lang="en-US">
+  <title>Validate asynchronous performance tuning</title>
+  <shortdesc>Follow these steps to validate the asynchronous performance tuning component in your environment.</shortdesc>
+  <taskbody>
+    <steps>
+      <step><cmd>Check the audit log to confirm the action was recorded correctly.</cmd></step>
+      <step><cmd>Click <uicontrol>Add</uicontrol> to open the new resource dialog.</cmd></step>
+      <step><cmd>Run a connectivity test to confirm the endpoint is reachable.</cmd></step>
+    </steps>
+  </taskbody>
+</task>

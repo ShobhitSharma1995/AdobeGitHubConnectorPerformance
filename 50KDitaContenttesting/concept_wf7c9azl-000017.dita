@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-wf7c9azl-000017" xml:lang="en-US">
+  <title>Distributed cache invalidation manage guide</title>
+  <shortdesc>This concept topic explains the principles behind distributed cache invalidation and how to manage it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Authentication tokens are short-lived and must be refreshed before expiry. Implement a background refresh mechanism to avoid disruption during peak traffic windows.</p>
+  </conbody>
+</concept>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-bx2icz9s-044209" xml:lang="en-US">
+  <title>Performance tuning analyze reference</title>
+  <shortdesc>This concept topic explains the principles behind resilient performance tuning and how to analyze it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Authentication tokens are short-lived and must be refreshed before expiry. Implement a background refresh mechanism to avoid disruption during peak traffic windows.</p>
+  </conbody>
+</concept>

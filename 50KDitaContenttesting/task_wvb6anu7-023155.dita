@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-wvb6anu7-023155" xml:lang="en-US">
+  <title>Restore high-availability container orchestration</title>
+  <shortdesc>Follow these steps to restore the high-availability container orchestration component in your environment.</shortdesc>
+  <taskbody>
+    <steps>
+      <step><cmd>Review the summary and click <uicontrol>Apply</uicontrol> to save changes.</cmd></step>
+      <step><cmd>Enter the required parameters in the fields provided.</cmd></step>
+      <step><cmd>Log in to the administration console using your credentials.</cmd></step>
+    </steps>
+  </taskbody>
+</task>

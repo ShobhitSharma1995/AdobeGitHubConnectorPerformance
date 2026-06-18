@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-xt1u6wc2-025455" xml:lang="en-US">
+  <title>How to validate real-time disaster recovery</title>
+  <shortdesc>This concept topic explains the principles behind real-time disaster recovery and how to validate it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Rate limiting is applied at the gateway level to protect downstream services from traffic spikes. Configure burst allowances carefully to avoid false throttling of legitimate clients.</p>
+    <p>Data integrity is maintained through write-ahead logging and periodic checkpoints. Recovery procedures must be tested regularly to ensure the RTO and RPO targets are met.</p>
+    <p>Partitioning strategy directly impacts query performance at scale. Choose partition keys that distribute load evenly and avoid hot spots in the storage layer.</p>
+    <p>Monitoring should be enabled at the service boundary to capture latency percentiles, error rates, and throughput metrics. These signals are essential for capacity planning and incident response.</p>
+    <section id="considerations-xt1u6wc2-025455">
+      <title>Key Considerations</title>
+      <p>When planning real-time disaster recovery deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the validate pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any validate operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

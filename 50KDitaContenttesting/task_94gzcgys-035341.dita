@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-94gzcgys-035341" xml:lang="en-US">
+  <title>Automate idempotent database indexing</title>
+  <shortdesc>Follow these steps to automate the idempotent database indexing component in your environment.</shortdesc>
+  <taskbody>
+    <steps>
+      <step><cmd>Navigate to the configuration panel and select the target environment.</cmd></step>
+      <step><cmd>Log in to the administration console using your credentials.</cmd></step>
+      <step><cmd>Notify the team via the operations channel that the change is live.</cmd></step>
+    </steps>
+  </taskbody>
+</task>

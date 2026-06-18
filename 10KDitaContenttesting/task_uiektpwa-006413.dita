@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-uiektpwa-006413" xml:lang="en-US">
+  <title>Scale federated content management</title>
+  <shortdesc>Follow these steps to scale the federated content management component in your environment.</shortdesc>
+  <taskbody>
+    <steps>
+      <step><cmd>Check the audit log to confirm the action was recorded correctly.</cmd></step>
+      <step><cmd>Notify the team via the operations channel that the change is live.</cmd></step>
+      <step><cmd>Log in to the administration console using your credentials.</cmd></step>
+    </steps>
+  </taskbody>
+</task>

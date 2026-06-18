@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-dz2bcw56-012188" xml:lang="en-US">
+  <title>Container orchestration secure reference</title>
+  <shortdesc>This concept topic explains the principles behind distributed container orchestration and how to secure it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Secrets are stored in an encrypted vault and injected at runtime via environment variables. Never embed credentials directly in configuration files or container images.</p>
+  </conbody>
+</concept>

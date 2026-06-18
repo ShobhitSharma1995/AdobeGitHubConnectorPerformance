@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-thnolpf8-011367" xml:lang="en-US">
+  <title>Automate high-availability container orchestration systems</title>
+  <shortdesc>This concept topic explains the principles behind high-availability container orchestration and how to automate it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Monitoring should be enabled at the service boundary to capture latency percentiles, error rates, and throughput metrics. These signals are essential for capacity planning and incident response.</p>
+  </conbody>
+</concept>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-43u2y2qi-023399" xml:lang="en-US">
+  <title>Distributed observability monitor guide</title>
+  <shortdesc>This concept topic explains the principles behind distributed observability and how to monitor it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Authentication tokens are short-lived and must be refreshed before expiry. Implement a background refresh mechanism to avoid disruption during peak traffic windows.</p>
+  </conbody>
+</concept>

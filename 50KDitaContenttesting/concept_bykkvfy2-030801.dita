@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-bykkvfy2-030801" xml:lang="en-US">
+  <title>How to provision encrypted schema evolution</title>
+  <shortdesc>This concept topic explains the principles behind encrypted schema evolution and how to provision it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Schema changes follow a backward-compatible evolution policy. Additive changes are deployed independently; breaking changes require coordinated versioning across all consumers.</p>
+    <p>Rate limiting is applied at the gateway level to protect downstream services from traffic spikes. Configure burst allowances carefully to avoid false throttling of legitimate clients.</p>
+    <section id="considerations-bykkvfy2-030801">
+      <title>Key Considerations</title>
+      <p>When planning encrypted schema evolution deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the provision pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any provision operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

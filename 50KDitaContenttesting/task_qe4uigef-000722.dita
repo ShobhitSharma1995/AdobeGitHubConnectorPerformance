@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-qe4uigef-000722" xml:lang="en-US">
+  <title>Upgrade distributed CI/CD pipelines</title>
+  <shortdesc>Follow these steps to upgrade the distributed CI/CD pipelines component in your environment.</shortdesc>
+  <taskbody>
+    <steps>
+      <step><cmd>Review the summary and click <uicontrol>Apply</uicontrol> to save changes.</cmd></step>
+      <step><cmd>Click <uicontrol>Add</uicontrol> to open the new resource dialog.</cmd></step>
+      <step><cmd>Notify the team via the operations channel that the change is live.</cmd></step>
+    </steps>
+  </taskbody>
+</task>

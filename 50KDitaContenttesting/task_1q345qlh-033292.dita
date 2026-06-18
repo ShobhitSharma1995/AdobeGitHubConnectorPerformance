@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-1q345qlh-033292" xml:lang="en-US">
+  <title>Automate fault-tolerant content management</title>
+  <shortdesc>Follow these steps to automate the fault-tolerant content management component in your environment.</shortdesc>
+  <taskbody>
+  <prereq>Ensure you have administrator access and that the content management service is running before proceeding.</prereq>
+    <steps>
+      <step><cmd>Navigate to the configuration panel and select the target environment.</cmd></step>
+      <step><cmd>Save the configuration file and restart the service to apply updates.</cmd></step>
+      <step><cmd>Click <uicontrol>Add</uicontrol> to open the new resource dialog.</cmd></step>
+      <step><cmd>Verify the operation completed successfully by checking the status indicator.</cmd></step>
+      <step><cmd>Log in to the administration console using your credentials.</cmd></step>
+    </steps>
+  <result>The fault-tolerant content management is now configured. Verify the status in the monitoring dashboard.</result>
+  </taskbody>
+</task>

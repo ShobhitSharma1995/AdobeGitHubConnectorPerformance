@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-6oddr81y-016796" xml:lang="en-US">
+  <title>Overview of federated schema evolution scale patterns</title>
+  <shortdesc>This concept topic explains the principles behind federated schema evolution and how to scale it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Partitioning strategy directly impacts query performance at scale. Choose partition keys that distribute load evenly and avoid hot spots in the storage layer.</p>
+  </conbody>
+</concept>

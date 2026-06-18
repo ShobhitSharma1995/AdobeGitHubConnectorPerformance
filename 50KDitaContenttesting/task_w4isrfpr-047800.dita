@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-w4isrfpr-047800" xml:lang="en-US">
+  <title>Provision real-time service mesh</title>
+  <shortdesc>Follow these steps to provision the real-time service mesh component in your environment.</shortdesc>
+  <taskbody>
+    <steps>
+      <step><cmd>Click <uicontrol>Add</uicontrol> to open the new resource dialog.</cmd></step>
+      <step><cmd>Review the summary and click <uicontrol>Apply</uicontrol> to save changes.</cmd></step>
+      <step><cmd>Verify the operation completed successfully by checking the status indicator.</cmd></step>
+    </steps>
+  </taskbody>
+</task>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-gfrvy1df-048878" xml:lang="en-US">
+  <title>Idempotent cache invalidation troubleshoot guide</title>
+  <shortdesc>This concept topic explains the principles behind idempotent cache invalidation and how to troubleshoot it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Schema changes follow a backward-compatible evolution policy. Additive changes are deployed independently; breaking changes require coordinated versioning across all consumers.</p>
+  </conbody>
+</concept>

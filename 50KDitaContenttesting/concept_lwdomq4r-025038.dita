@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-lwdomq4r-025038" xml:lang="en-US">
+  <title>Encrypted cloud infrastructure scale guide</title>
+  <shortdesc>This concept topic explains the principles behind encrypted cloud infrastructure and how to scale it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Data integrity is maintained through write-ahead logging and periodic checkpoints. Recovery procedures must be tested regularly to ensure the RTO and RPO targets are met.</p>
+    <p>Schema changes follow a backward-compatible evolution policy. Additive changes are deployed independently; breaking changes require coordinated versioning across all consumers.</p>
+    <p>The configuration requires careful attention to resource limits and timeout values. Incorrect settings may lead to degraded throughput or connection pool exhaustion under sustained load conditions.</p>
+    <p>Secrets are stored in an encrypted vault and injected at runtime via environment variables. Never embed credentials directly in configuration files or container images.</p>
+    <section id="considerations-lwdomq4r-025038">
+      <title>Key Considerations</title>
+      <p>When planning encrypted cloud infrastructure deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the scale pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any scale operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

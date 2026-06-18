@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-gq8php6v-004134" xml:lang="en-US">
+  <title>Secure distributed observability</title>
+  <shortdesc>Follow these steps to secure the distributed observability component in your environment.</shortdesc>
+  <taskbody>
+    <steps>
+      <step><cmd>Verify the operation completed successfully by checking the status indicator.</cmd></step>
+      <step><cmd>Log in to the administration console using your credentials.</cmd></step>
+      <step><cmd>Enter the required parameters in the fields provided.</cmd></step>
+    </steps>
+  </taskbody>
+</task>

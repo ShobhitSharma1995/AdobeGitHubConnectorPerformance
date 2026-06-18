@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-saqx08b9-015284" xml:lang="en-US">
+  <title>Idempotent API integration migrate guide</title>
+  <shortdesc>This concept topic explains the principles behind idempotent API integration and how to migrate it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Authentication tokens are short-lived and must be refreshed before expiry. Implement a background refresh mechanism to avoid disruption during peak traffic windows.</p>
+    <p>Data integrity is maintained through write-ahead logging and periodic checkpoints. Recovery procedures must be tested regularly to ensure the RTO and RPO targets are met.</p>
+    <p>Schema changes follow a backward-compatible evolution policy. Additive changes are deployed independently; breaking changes require coordinated versioning across all consumers.</p>
+    <section id="considerations-saqx08b9-015284">
+      <title>Key Considerations</title>
+      <p>When planning idempotent API integration deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the migrate pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any migrate operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

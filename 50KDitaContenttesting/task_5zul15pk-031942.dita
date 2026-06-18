@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-5zul15pk-031942" xml:lang="en-US">
+  <title>Manage stateless event streaming</title>
+  <shortdesc>Follow these steps to manage the stateless event streaming component in your environment.</shortdesc>
+  <taskbody>
+    <steps>
+      <step><cmd>Click <uicontrol>Add</uicontrol> to open the new resource dialog.</cmd></step>
+      <step><cmd>Enter the required parameters in the fields provided.</cmd></step>
+      <step><cmd>Navigate to the configuration panel and select the target environment.</cmd></step>
+    </steps>
+  </taskbody>
+</task>

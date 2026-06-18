@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-ydsvgysx-047072" xml:lang="en-US">
+  <title>Containerized performance tuning upgrade guide</title>
+  <shortdesc>This concept topic explains the principles behind containerized performance tuning and how to upgrade it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Rate limiting is applied at the gateway level to protect downstream services from traffic spikes. Configure burst allowances carefully to avoid false throttling of legitimate clients.</p>
+    <p>Authentication tokens are short-lived and must be refreshed before expiry. Implement a background refresh mechanism to avoid disruption during peak traffic windows.</p>
+    <p>The configuration requires careful attention to resource limits and timeout values. Incorrect settings may lead to degraded throughput or connection pool exhaustion under sustained load conditions.</p>
+    <section id="considerations-ydsvgysx-047072">
+      <title>Key Considerations</title>
+      <p>When planning containerized performance tuning deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the upgrade pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any upgrade operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

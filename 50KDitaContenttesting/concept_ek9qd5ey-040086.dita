@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-ek9qd5ey-040086" xml:lang="en-US">
+  <title>Event-driven event streaming optimize guide</title>
+  <shortdesc>This concept topic explains the principles behind event-driven event streaming and how to optimize it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>The configuration requires careful attention to resource limits and timeout values. Incorrect settings may lead to degraded throughput or connection pool exhaustion under sustained load conditions.</p>
+    <p>Monitoring should be enabled at the service boundary to capture latency percentiles, error rates, and throughput metrics. These signals are essential for capacity planning and incident response.</p>
+    <p>Schema changes follow a backward-compatible evolution policy. Additive changes are deployed independently; breaking changes require coordinated versioning across all consumers.</p>
+    <section id="considerations-ek9qd5ey-040086">
+      <title>Key Considerations</title>
+      <p>When planning event-driven event streaming deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the optimize pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any optimize operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-lei2xqe8-007717" xml:lang="en-US">
+  <title>Manage resilient container orchestration</title>
+  <shortdesc>Follow these steps to manage the resilient container orchestration component in your environment.</shortdesc>
+  <taskbody>
+    <steps>
+      <step><cmd>Verify the operation completed successfully by checking the status indicator.</cmd></step>
+      <step><cmd>Notify the team via the operations channel that the change is live.</cmd></step>
+      <step><cmd>Run a connectivity test to confirm the endpoint is reachable.</cmd></step>
+    </steps>
+  </taskbody>
+</task>

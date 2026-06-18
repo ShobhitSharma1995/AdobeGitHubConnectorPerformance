@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-r41k40j7-016896" xml:lang="en-US">
+  <title>How to synchronize high-availability observability</title>
+  <shortdesc>This concept topic explains the principles behind high-availability observability and how to synchronize it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Partitioning strategy directly impacts query performance at scale. Choose partition keys that distribute load evenly and avoid hot spots in the storage layer.</p>
+    <p>Authentication tokens are short-lived and must be refreshed before expiry. Implement a background refresh mechanism to avoid disruption during peak traffic windows.</p>
+    <section id="considerations-r41k40j7-016896">
+      <title>Key Considerations</title>
+      <p>When planning high-availability observability deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the synchronize pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any synchronize operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

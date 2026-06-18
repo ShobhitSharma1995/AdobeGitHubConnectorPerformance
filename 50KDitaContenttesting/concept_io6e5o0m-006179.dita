@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-io6e5o0m-006179" xml:lang="en-US">
+  <title>Upgrade scalable container orchestration systems</title>
+  <shortdesc>This concept topic explains the principles behind scalable container orchestration and how to upgrade it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Data integrity is maintained through write-ahead logging and periodic checkpoints. Recovery procedures must be tested regularly to ensure the RTO and RPO targets are met.</p>
+  </conbody>
+</concept>

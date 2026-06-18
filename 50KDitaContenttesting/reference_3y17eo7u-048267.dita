@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="ref-3y17eo7u-048267" xml:lang="en-US">
+  <title>Distributed container orchestration — manage parameters</title>
+  <shortdesc>Reference for the configuration parameters used when you manage a distributed container orchestration deployment.</shortdesc>
+  <refbody>
+    <table>
+      <tgroup cols="3">
+        <colspec colname="param"/>
+        <colspec colname="default"/>
+        <colspec colname="desc"/>
+        <thead>
+          <row>
+            <entry>Parameter</entry>
+            <entry>Default</entry>
+            <entry>Description</entry>
+          </row>
+        </thead>
+        <tbody>
+        <row>
+          <entry>Log Level</entry>
+          <entry>INFO</entry>
+          <entry>Verbosity of the service log output.</entry>
+        </row>
+        <row>
+          <entry>Connection Timeout</entry>
+          <entry>30s</entry>
+          <entry>Maximum wait time before a connection attempt fails.</entry>
+        </row>
+        <row>
+          <entry>Max Pool Size</entry>
+          <entry>50</entry>
+          <entry>Upper bound on concurrent database connections.</entry>
+        </row>
+        </tbody>
+      </tgroup>
+    </table>
+  </refbody>
+</reference>

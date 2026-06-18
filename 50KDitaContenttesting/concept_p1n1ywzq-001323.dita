@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-p1n1ywzq-001323" xml:lang="en-US">
+  <title>Secure resilient message queuing systems</title>
+  <shortdesc>This concept topic explains the principles behind resilient message queuing and how to secure it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Secrets are stored in an encrypted vault and injected at runtime via environment variables. Never embed credentials directly in configuration files or container images.</p>
+    <p>Authentication tokens are short-lived and must be refreshed before expiry. Implement a background refresh mechanism to avoid disruption during peak traffic windows.</p>
+    <p>This component provides a robust mechanism for handling large-scale data operations across distributed environments. It ensures consistency and reliability through well-defined transactional boundaries and retry semantics.</p>
+    <section id="considerations-p1n1ywzq-001323">
+      <title>Key Considerations</title>
+      <p>When planning resilient message queuing deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the secure pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any secure operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

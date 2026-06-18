@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-6wbxzc0o-046683" xml:lang="en-US">
+  <title>Performance tuning monitor reference</title>
+  <shortdesc>This concept topic explains the principles behind scalable performance tuning and how to monitor it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Rate limiting is applied at the gateway level to protect downstream services from traffic spikes. Configure burst allowances carefully to avoid false throttling of legitimate clients.</p>
+    <p>Partitioning strategy directly impacts query performance at scale. Choose partition keys that distribute load evenly and avoid hot spots in the storage layer.</p>
+    <section id="considerations-6wbxzc0o-046683">
+      <title>Key Considerations</title>
+      <p>When planning scalable performance tuning deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the monitor pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any monitor operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

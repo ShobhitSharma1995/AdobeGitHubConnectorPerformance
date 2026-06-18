@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-bitza74w-016816" xml:lang="en-US">
+  <title>Ci/cd pipelines automate reference</title>
+  <shortdesc>This concept topic explains the principles behind real-time CI/CD pipelines and how to automate it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Authentication tokens are short-lived and must be refreshed before expiry. Implement a background refresh mechanism to avoid disruption during peak traffic windows.</p>
+    <p>Schema changes follow a backward-compatible evolution policy. Additive changes are deployed independently; breaking changes require coordinated versioning across all consumers.</p>
+    <p>Data integrity is maintained through write-ahead logging and periodic checkpoints. Recovery procedures must be tested regularly to ensure the RTO and RPO targets are met.</p>
+    <section id="considerations-bitza74w-016816">
+      <title>Key Considerations</title>
+      <p>When planning real-time CI/CD pipelines deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the automate pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any automate operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

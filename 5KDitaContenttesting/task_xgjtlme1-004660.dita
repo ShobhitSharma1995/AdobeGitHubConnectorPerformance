@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-xgjtlme1-004660" xml:lang="en-US">
+  <title>Manage event-driven performance tuning</title>
+  <shortdesc>Follow these steps to manage the event-driven performance tuning component in your environment.</shortdesc>
+  <taskbody>
+    <steps>
+      <step><cmd>Navigate to the configuration panel and select the target environment.</cmd></step>
+      <step><cmd>Enter the required parameters in the fields provided.</cmd></step>
+      <step><cmd>Notify the team via the operations channel that the change is live.</cmd></step>
+    </steps>
+  </taskbody>
+</task>

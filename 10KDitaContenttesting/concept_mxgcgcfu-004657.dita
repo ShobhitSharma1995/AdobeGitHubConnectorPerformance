@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-mxgcgcfu-004657" xml:lang="en-US">
+  <title>How to validate fault-tolerant user authentication</title>
+  <shortdesc>This concept topic explains the principles behind fault-tolerant user authentication and how to validate it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Health checks are registered at startup and polled every thirty seconds. A failing health check triggers automatic removal from the load balancer pool and alerts the on-call engineer.</p>
+    <p>Secrets are stored in an encrypted vault and injected at runtime via environment variables. Never embed credentials directly in configuration files or container images.</p>
+    <section id="considerations-mxgcgcfu-004657">
+      <title>Key Considerations</title>
+      <p>When planning fault-tolerant user authentication deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the validate pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any validate operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

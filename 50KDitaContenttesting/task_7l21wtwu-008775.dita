@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-7l21wtwu-008775" xml:lang="en-US">
+  <title>Upgrade encrypted service mesh</title>
+  <shortdesc>Follow these steps to upgrade the encrypted service mesh component in your environment.</shortdesc>
+  <taskbody>
+    <steps>
+      <step><cmd>Save the configuration file and restart the service to apply updates.</cmd></step>
+      <step><cmd>Log in to the administration console using your credentials.</cmd></step>
+      <step><cmd>Run a connectivity test to confirm the endpoint is reachable.</cmd></step>
+    </steps>
+  </taskbody>
+</task>

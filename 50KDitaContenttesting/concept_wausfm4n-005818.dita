@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-wausfm4n-005818" xml:lang="en-US">
+  <title>Monitor real-time event streaming systems</title>
+  <shortdesc>This concept topic explains the principles behind real-time event streaming and how to monitor it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Monitoring should be enabled at the service boundary to capture latency percentiles, error rates, and throughput metrics. These signals are essential for capacity planning and incident response.</p>
+  </conbody>
+</concept>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-3u2g3rxo-000550" xml:lang="en-US">
+  <title>Integrate distributed content management</title>
+  <shortdesc>Follow these steps to integrate the distributed content management component in your environment.</shortdesc>
+  <taskbody>
+    <steps>
+      <step><cmd>Enter the required parameters in the fields provided.</cmd></step>
+      <step><cmd>Click <uicontrol>Add</uicontrol> to open the new resource dialog.</cmd></step>
+      <step><cmd>Log in to the administration console using your credentials.</cmd></step>
+    </steps>
+  </taskbody>
+</task>

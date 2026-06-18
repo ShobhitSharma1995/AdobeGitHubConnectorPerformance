@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-so6plr7i-007172" xml:lang="en-US">
+  <title>Validate stateless microservices</title>
+  <shortdesc>Follow these steps to validate the stateless microservices component in your environment.</shortdesc>
+  <taskbody>
+    <steps>
+      <step><cmd>Click <uicontrol>Add</uicontrol> to open the new resource dialog.</cmd></step>
+      <step><cmd>Verify the operation completed successfully by checking the status indicator.</cmd></step>
+      <step><cmd>Run a connectivity test to confirm the endpoint is reachable.</cmd></step>
+    </steps>
+  </taskbody>
+</task>

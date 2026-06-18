@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-j6i3vb7h-013152" xml:lang="en-US">
+  <title>Monitor fault-tolerant CI/CD pipelines</title>
+  <shortdesc>Follow these steps to monitor the fault-tolerant CI/CD pipelines component in your environment.</shortdesc>
+  <taskbody>
+  <prereq>Ensure you have administrator access and that the CI/CD pipelines service is running before proceeding.</prereq>
+    <steps>
+      <step><cmd>Run a connectivity test to confirm the endpoint is reachable.</cmd></step>
+      <step><cmd>Review the summary and click <uicontrol>Apply</uicontrol> to save changes.</cmd></step>
+      <step><cmd>Verify the operation completed successfully by checking the status indicator.</cmd></step>
+      <step><cmd>Save the configuration file and restart the service to apply updates.</cmd></step>
+      <step><cmd>Click <uicontrol>Add</uicontrol> to open the new resource dialog.</cmd></step>
+      <step><cmd>Notify the team via the operations channel that the change is live.</cmd></step>
+      <step><cmd>Navigate to the configuration panel and select the target environment.</cmd></step>
+    </steps>
+  <result>The fault-tolerant CI/CD pipelines is now configured. Verify the status in the monitoring dashboard.</result>
+  </taskbody>
+</task>

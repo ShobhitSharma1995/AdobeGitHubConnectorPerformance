@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-t92d1hq1-045253" xml:lang="en-US">
+  <title>Configure distributed rate limiting</title>
+  <shortdesc>Follow these steps to configure the distributed rate limiting component in your environment.</shortdesc>
+  <taskbody>
+    <steps>
+      <step><cmd>Review the summary and click <uicontrol>Apply</uicontrol> to save changes.</cmd></step>
+      <step><cmd>Check the audit log to confirm the action was recorded correctly.</cmd></step>
+      <step><cmd>Verify the operation completed successfully by checking the status indicator.</cmd></step>
+    </steps>
+  </taskbody>
+</task>

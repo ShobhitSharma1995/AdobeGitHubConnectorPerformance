@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-fxabstxt-002244" xml:lang="en-US">
+  <title>How to migrate asynchronous observability</title>
+  <shortdesc>This concept topic explains the principles behind asynchronous observability and how to migrate it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Partitioning strategy directly impacts query performance at scale. Choose partition keys that distribute load evenly and avoid hot spots in the storage layer.</p>
+    <p>Authentication tokens are short-lived and must be refreshed before expiry. Implement a background refresh mechanism to avoid disruption during peak traffic windows.</p>
+    <p>Secrets are stored in an encrypted vault and injected at runtime via environment variables. Never embed credentials directly in configuration files or container images.</p>
+    <section id="considerations-fxabstxt-002244">
+      <title>Key Considerations</title>
+      <p>When planning asynchronous observability deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the migrate pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any migrate operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

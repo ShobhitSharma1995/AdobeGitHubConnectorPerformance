@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-bqkzij5a-016295" xml:lang="en-US">
+  <title>Monitor fault-tolerant microservices</title>
+  <shortdesc>Follow these steps to monitor the fault-tolerant microservices component in your environment.</shortdesc>
+  <taskbody>
+    <steps>
+      <step><cmd>Notify the team via the operations channel that the change is live.</cmd></step>
+      <step><cmd>Enter the required parameters in the fields provided.</cmd></step>
+      <step><cmd>Log in to the administration console using your credentials.</cmd></step>
+    </steps>
+  </taskbody>
+</task>

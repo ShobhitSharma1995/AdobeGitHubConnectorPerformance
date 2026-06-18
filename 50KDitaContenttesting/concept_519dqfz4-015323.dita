@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-519dqfz4-015323" xml:lang="en-US">
+  <title>Configure high-availability event streaming systems</title>
+  <shortdesc>This concept topic explains the principles behind high-availability event streaming and how to configure it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>This component provides a robust mechanism for handling large-scale data operations across distributed environments. It ensures consistency and reliability through well-defined transactional boundaries and retry semantics.</p>
+  </conbody>
+</concept>

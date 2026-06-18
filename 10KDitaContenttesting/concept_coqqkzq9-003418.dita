@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-coqqkzq9-003418" xml:lang="en-US">
+  <title>How to configure federated database indexing</title>
+  <shortdesc>This concept topic explains the principles behind federated database indexing and how to configure it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Authentication tokens are short-lived and must be refreshed before expiry. Implement a background refresh mechanism to avoid disruption during peak traffic windows.</p>
+    <p>Secrets are stored in an encrypted vault and injected at runtime via environment variables. Never embed credentials directly in configuration files or container images.</p>
+    <section id="considerations-coqqkzq9-003418">
+      <title>Key Considerations</title>
+      <p>When planning federated database indexing deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the configure pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any configure operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

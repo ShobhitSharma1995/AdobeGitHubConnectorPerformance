@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-g1i7f41s-047923" xml:lang="en-US">
+  <title>Optimize clustered CI/CD pipelines</title>
+  <shortdesc>Follow these steps to optimize the clustered CI/CD pipelines component in your environment.</shortdesc>
+  <taskbody>
+    <steps>
+      <step><cmd>Navigate to the configuration panel and select the target environment.</cmd></step>
+      <step><cmd>Enter the required parameters in the fields provided.</cmd></step>
+      <step><cmd>Check the audit log to confirm the action was recorded correctly.</cmd></step>
+    </steps>
+  </taskbody>
+</task>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-79xwc6w8-026465" xml:lang="en-US">
+  <title>Overview of stateless observability configure patterns</title>
+  <shortdesc>This concept topic explains the principles behind stateless observability and how to configure it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Authentication tokens are short-lived and must be refreshed before expiry. Implement a background refresh mechanism to avoid disruption during peak traffic windows.</p>
+    <p>Secrets are stored in an encrypted vault and injected at runtime via environment variables. Never embed credentials directly in configuration files or container images.</p>
+    <section id="considerations-79xwc6w8-026465">
+      <title>Key Considerations</title>
+      <p>When planning stateless observability deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the configure pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any configure operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

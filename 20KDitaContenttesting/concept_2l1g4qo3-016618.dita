@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-2l1g4qo3-016618" xml:lang="en-US">
+  <title>Fault-tolerant performance tuning restore guide</title>
+  <shortdesc>This concept topic explains the principles behind fault-tolerant performance tuning and how to restore it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Secrets are stored in an encrypted vault and injected at runtime via environment variables. Never embed credentials directly in configuration files or container images.</p>
+  </conbody>
+</concept>

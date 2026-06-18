@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-mexmwj5y-018082" xml:lang="en-US">
+  <title>Monitor resilient microservices systems</title>
+  <shortdesc>This concept topic explains the principles behind resilient microservices and how to monitor it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Secrets are stored in an encrypted vault and injected at runtime via environment variables. Never embed credentials directly in configuration files or container images.</p>
+    <p>This component provides a robust mechanism for handling large-scale data operations across distributed environments. It ensures consistency and reliability through well-defined transactional boundaries and retry semantics.</p>
+    <p>Monitoring should be enabled at the service boundary to capture latency percentiles, error rates, and throughput metrics. These signals are essential for capacity planning and incident response.</p>
+    <section id="considerations-mexmwj5y-018082">
+      <title>Key Considerations</title>
+      <p>When planning resilient microservices deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the monitor pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any monitor operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

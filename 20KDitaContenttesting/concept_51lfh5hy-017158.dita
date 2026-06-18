@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-51lfh5hy-017158" xml:lang="en-US">
+  <title>High-availability cloud infrastructure analyze guide</title>
+  <shortdesc>This concept topic explains the principles behind high-availability cloud infrastructure and how to analyze it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>The configuration requires careful attention to resource limits and timeout values. Incorrect settings may lead to degraded throughput or connection pool exhaustion under sustained load conditions.</p>
+  </conbody>
+</concept>

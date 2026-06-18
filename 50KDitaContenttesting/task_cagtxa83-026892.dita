@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-cagtxa83-026892" xml:lang="en-US">
+  <title>Audit asynchronous rate limiting</title>
+  <shortdesc>Follow these steps to audit the asynchronous rate limiting component in your environment.</shortdesc>
+  <taskbody>
+    <steps>
+      <step><cmd>Log in to the administration console using your credentials.</cmd></step>
+      <step><cmd>Check the audit log to confirm the action was recorded correctly.</cmd></step>
+      <step><cmd>Verify the operation completed successfully by checking the status indicator.</cmd></step>
+    </steps>
+  </taskbody>
+</task>

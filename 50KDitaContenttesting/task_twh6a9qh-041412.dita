@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-twh6a9qh-041412" xml:lang="en-US">
+  <title>Monitor real-time performance tuning</title>
+  <shortdesc>Follow these steps to monitor the real-time performance tuning component in your environment.</shortdesc>
+  <taskbody>
+  <prereq>Ensure you have administrator access and that the performance tuning service is running before proceeding.</prereq>
+    <steps>
+      <step><cmd>Enter the required parameters in the fields provided.</cmd></step>
+      <step><cmd>Log in to the administration console using your credentials.</cmd></step>
+      <step><cmd>Navigate to the configuration panel and select the target environment.</cmd></step>
+      <step><cmd>Check the audit log to confirm the action was recorded correctly.</cmd></step>
+      <step><cmd>Review the summary and click <uicontrol>Apply</uicontrol> to save changes.</cmd></step>
+    </steps>
+  <result>The real-time performance tuning is now configured. Verify the status in the monitoring dashboard.</result>
+  </taskbody>
+</task>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-vjjuepnf-016134" xml:lang="en-US">
+  <title>How to automate serverless data migration</title>
+  <shortdesc>This concept topic explains the principles behind serverless data migration and how to automate it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>This component provides a robust mechanism for handling large-scale data operations across distributed environments. It ensures consistency and reliability through well-defined transactional boundaries and retry semantics.</p>
+  </conbody>
+</concept>

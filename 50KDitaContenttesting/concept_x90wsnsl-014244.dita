@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-x90wsnsl-014244" xml:lang="en-US">
+  <title>Automate event-driven event streaming systems</title>
+  <shortdesc>This concept topic explains the principles behind event-driven event streaming and how to automate it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Secrets are stored in an encrypted vault and injected at runtime via environment variables. Never embed credentials directly in configuration files or container images.</p>
+    <p>Rate limiting is applied at the gateway level to protect downstream services from traffic spikes. Configure burst allowances carefully to avoid false throttling of legitimate clients.</p>
+    <section id="considerations-x90wsnsl-014244">
+      <title>Key Considerations</title>
+      <p>When planning event-driven event streaming deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the automate pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any automate operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

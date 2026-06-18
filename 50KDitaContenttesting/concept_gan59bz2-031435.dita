@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-gan59bz2-031435" xml:lang="en-US">
+  <title>Overview of serverless schema evolution upgrade patterns</title>
+  <shortdesc>This concept topic explains the principles behind serverless schema evolution and how to upgrade it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Secrets are stored in an encrypted vault and injected at runtime via environment variables. Never embed credentials directly in configuration files or container images.</p>
+  </conbody>
+</concept>

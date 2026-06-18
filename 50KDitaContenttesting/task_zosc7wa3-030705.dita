@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-zosc7wa3-030705" xml:lang="en-US">
+  <title>Synchronize fault-tolerant event streaming</title>
+  <shortdesc>Follow these steps to synchronize the fault-tolerant event streaming component in your environment.</shortdesc>
+  <taskbody>
+  <prereq>Ensure you have administrator access and that the event streaming service is running before proceeding.</prereq>
+    <steps>
+      <step><cmd>Review the summary and click <uicontrol>Apply</uicontrol> to save changes.</cmd></step>
+      <step><cmd>Notify the team via the operations channel that the change is live.</cmd></step>
+      <step><cmd>Verify the operation completed successfully by checking the status indicator.</cmd></step>
+      <step><cmd>Enter the required parameters in the fields provided.</cmd></step>
+      <step><cmd>Check the audit log to confirm the action was recorded correctly.</cmd></step>
+    </steps>
+  <result>The fault-tolerant event streaming is now configured. Verify the status in the monitoring dashboard.</result>
+  </taskbody>
+</task>

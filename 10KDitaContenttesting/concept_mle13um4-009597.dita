@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-mle13um4-009597" xml:lang="en-US">
+  <title>Real-time rate limiting restore guide</title>
+  <shortdesc>This concept topic explains the principles behind real-time rate limiting and how to restore it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Health checks are registered at startup and polled every thirty seconds. A failing health check triggers automatic removal from the load balancer pool and alerts the on-call engineer.</p>
+    <p>The configuration requires careful attention to resource limits and timeout values. Incorrect settings may lead to degraded throughput or connection pool exhaustion under sustained load conditions.</p>
+    <section id="considerations-mle13um4-009597">
+      <title>Key Considerations</title>
+      <p>When planning real-time rate limiting deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the restore pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any restore operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

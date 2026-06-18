@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-4kii1nq0-000536" xml:lang="en-US">
+  <title>Network security manage reference</title>
+  <shortdesc>This concept topic explains the principles behind stateless network security and how to manage it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Partitioning strategy directly impacts query performance at scale. Choose partition keys that distribute load evenly and avoid hot spots in the storage layer.</p>
+    <p>Secrets are stored in an encrypted vault and injected at runtime via environment variables. Never embed credentials directly in configuration files or container images.</p>
+    <section id="considerations-4kii1nq0-000536">
+      <title>Key Considerations</title>
+      <p>When planning stateless network security deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the manage pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any manage operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

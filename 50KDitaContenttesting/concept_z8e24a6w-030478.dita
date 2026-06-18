@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-z8e24a6w-030478" xml:lang="en-US">
+  <title>How to integrate fault-tolerant CI/CD pipelines</title>
+  <shortdesc>This concept topic explains the principles behind fault-tolerant CI/CD pipelines and how to integrate it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>This component provides a robust mechanism for handling large-scale data operations across distributed environments. It ensures consistency and reliability through well-defined transactional boundaries and retry semantics.</p>
+    <p>Data integrity is maintained through write-ahead logging and periodic checkpoints. Recovery procedures must be tested regularly to ensure the RTO and RPO targets are met.</p>
+    <section id="considerations-z8e24a6w-030478">
+      <title>Key Considerations</title>
+      <p>When planning fault-tolerant CI/CD pipelines deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the integrate pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any integrate operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

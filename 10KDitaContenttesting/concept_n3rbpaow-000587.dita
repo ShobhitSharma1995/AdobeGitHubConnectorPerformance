@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-n3rbpaow-000587" xml:lang="en-US">
+  <title>Performance tuning optimize reference</title>
+  <shortdesc>This concept topic explains the principles behind clustered performance tuning and how to optimize it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Authentication tokens are short-lived and must be refreshed before expiry. Implement a background refresh mechanism to avoid disruption during peak traffic windows.</p>
+    <p>Rate limiting is applied at the gateway level to protect downstream services from traffic spikes. Configure burst allowances carefully to avoid false throttling of legitimate clients.</p>
+    <section id="considerations-n3rbpaow-000587">
+      <title>Key Considerations</title>
+      <p>When planning clustered performance tuning deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the optimize pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any optimize operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

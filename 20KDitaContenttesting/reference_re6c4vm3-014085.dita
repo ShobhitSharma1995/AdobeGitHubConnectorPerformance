@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="ref-re6c4vm3-014085" xml:lang="en-US">
+  <title>Federated network security — configure parameters</title>
+  <shortdesc>Reference for the configuration parameters used when you configure a federated network security deployment.</shortdesc>
+  <refbody>
+    <table>
+      <tgroup cols="3">
+        <colspec colname="param"/>
+        <colspec colname="default"/>
+        <colspec colname="desc"/>
+        <thead>
+          <row>
+            <entry>Parameter</entry>
+            <entry>Default</entry>
+            <entry>Description</entry>
+          </row>
+        </thead>
+        <tbody>
+        <row>
+          <entry>Log Level</entry>
+          <entry>INFO</entry>
+          <entry>Verbosity of the service log output.</entry>
+        </row>
+        <row>
+          <entry>Thread Pool</entry>
+          <entry>20</entry>
+          <entry>Number of worker threads available for request processing.</entry>
+        </row>
+        <row>
+          <entry>Sync Interval</entry>
+          <entry>60s</entry>
+          <entry>Frequency of background synchronization jobs.</entry>
+        </row>
+        <row>
+          <entry>Max Pool Size</entry>
+          <entry>50</entry>
+          <entry>Upper bound on concurrent database connections.</entry>
+        </row>
+        <row>
+          <entry>Connection Timeout</entry>
+          <entry>30s</entry>
+          <entry>Maximum wait time before a connection attempt fails.</entry>
+        </row>
+        </tbody>
+      </tgroup>
+    </table>
+  <section id="notes-re6c4vm3-014085">
+    <title>Usage Notes</title>
+    <p>All parameters are case-sensitive. Changes take effect after the service is restarted. Consult the network security administrator guide for environment-specific override instructions.</p>
+  </section>
+  </refbody>
+</reference>

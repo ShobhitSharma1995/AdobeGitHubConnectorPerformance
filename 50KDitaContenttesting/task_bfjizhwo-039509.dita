@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-bfjizhwo-039509" xml:lang="en-US">
+  <title>Validate clustered cloud infrastructure</title>
+  <shortdesc>Follow these steps to validate the clustered cloud infrastructure component in your environment.</shortdesc>
+  <taskbody>
+  <prereq>Ensure you have administrator access and that the cloud infrastructure service is running before proceeding.</prereq>
+    <steps>
+      <step><cmd>Check the audit log to confirm the action was recorded correctly.</cmd></step>
+      <step><cmd>Notify the team via the operations channel that the change is live.</cmd></step>
+      <step><cmd>Log in to the administration console using your credentials.</cmd></step>
+      <step><cmd>Verify the operation completed successfully by checking the status indicator.</cmd></step>
+      <step><cmd>Click <uicontrol>Add</uicontrol> to open the new resource dialog.</cmd></step>
+    </steps>
+  <result>The clustered cloud infrastructure is now configured. Verify the status in the monitoring dashboard.</result>
+  </taskbody>
+</task>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-07om6vky-038521" xml:lang="en-US">
+  <title>Validate distributed CI/CD pipelines</title>
+  <shortdesc>Follow these steps to validate the distributed CI/CD pipelines component in your environment.</shortdesc>
+  <taskbody>
+  <prereq>Ensure you have administrator access and that the CI/CD pipelines service is running before proceeding.</prereq>
+    <steps>
+      <step><cmd>Click <uicontrol>Add</uicontrol> to open the new resource dialog.</cmd></step>
+      <step><cmd>Check the audit log to confirm the action was recorded correctly.</cmd></step>
+      <step><cmd>Verify the operation completed successfully by checking the status indicator.</cmd></step>
+      <step><cmd>Navigate to the configuration panel and select the target environment.</cmd></step>
+      <step><cmd>Enter the required parameters in the fields provided.</cmd></step>
+      <step><cmd>Review the summary and click <uicontrol>Apply</uicontrol> to save changes.</cmd></step>
+      <step><cmd>Log in to the administration console using your credentials.</cmd></step>
+      <step><cmd>Save the configuration file and restart the service to apply updates.</cmd></step>
+    </steps>
+  <result>The distributed CI/CD pipelines is now configured. Verify the status in the monitoring dashboard.</result>
+  </taskbody>
+</task>

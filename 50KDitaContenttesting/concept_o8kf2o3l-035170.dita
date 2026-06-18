@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-o8kf2o3l-035170" xml:lang="en-US">
+  <title>Overview of containerized microservices validate patterns</title>
+  <shortdesc>This concept topic explains the principles behind containerized microservices and how to validate it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Authentication tokens are short-lived and must be refreshed before expiry. Implement a background refresh mechanism to avoid disruption during peak traffic windows.</p>
+    <p>Data integrity is maintained through write-ahead logging and periodic checkpoints. Recovery procedures must be tested regularly to ensure the RTO and RPO targets are met.</p>
+    <section id="considerations-o8kf2o3l-035170">
+      <title>Key Considerations</title>
+      <p>When planning containerized microservices deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the validate pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any validate operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="ref-wfurxy3m-002611" xml:lang="en-US">
+  <title>Containerized service mesh — synchronize parameters</title>
+  <shortdesc>Reference for the configuration parameters used when you synchronize a containerized service mesh deployment.</shortdesc>
+  <refbody>
+    <table>
+      <tgroup cols="3">
+        <colspec colname="param"/>
+        <colspec colname="default"/>
+        <colspec colname="desc"/>
+        <thead>
+          <row>
+            <entry>Parameter</entry>
+            <entry>Default</entry>
+            <entry>Description</entry>
+          </row>
+        </thead>
+        <tbody>
+        <row>
+          <entry>Cache TTL</entry>
+          <entry>300s</entry>
+          <entry>Time-to-live for cached responses before re-validation.</entry>
+        </row>
+        <row>
+          <entry>Idle Timeout</entry>
+          <entry>600s</entry>
+          <entry>Duration before an idle connection is released.</entry>
+        </row>
+        <row>
+          <entry>Thread Pool</entry>
+          <entry>20</entry>
+          <entry>Number of worker threads available for request processing.</entry>
+        </row>
+        </tbody>
+      </tgroup>
+    </table>
+  </refbody>
+</reference>

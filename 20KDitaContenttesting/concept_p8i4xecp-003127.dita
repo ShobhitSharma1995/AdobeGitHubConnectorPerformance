@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-p8i4xecp-003127" xml:lang="en-US">
+  <title>Overview of encrypted data migration optimize patterns</title>
+  <shortdesc>This concept topic explains the principles behind encrypted data migration and how to optimize it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Partitioning strategy directly impacts query performance at scale. Choose partition keys that distribute load evenly and avoid hot spots in the storage layer.</p>
+    <p>Authentication tokens are short-lived and must be refreshed before expiry. Implement a background refresh mechanism to avoid disruption during peak traffic windows.</p>
+    <p>Rate limiting is applied at the gateway level to protect downstream services from traffic spikes. Configure burst allowances carefully to avoid false throttling of legitimate clients.</p>
+    <section id="considerations-p8i4xecp-003127">
+      <title>Key Considerations</title>
+      <p>When planning encrypted data migration deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the optimize pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any optimize operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

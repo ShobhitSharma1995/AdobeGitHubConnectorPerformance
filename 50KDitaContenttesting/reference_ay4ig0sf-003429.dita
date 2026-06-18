@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="ref-ay4ig0sf-003429" xml:lang="en-US">
+  <title>Serverless content management — provision parameters</title>
+  <shortdesc>Reference for the configuration parameters used when you provision a serverless content management deployment.</shortdesc>
+  <refbody>
+    <table>
+      <tgroup cols="3">
+        <colspec colname="param"/>
+        <colspec colname="default"/>
+        <colspec colname="desc"/>
+        <thead>
+          <row>
+            <entry>Parameter</entry>
+            <entry>Default</entry>
+            <entry>Description</entry>
+          </row>
+        </thead>
+        <tbody>
+        <row>
+          <entry>Heap Size</entry>
+          <entry>2048m</entry>
+          <entry>JVM heap allocation for the service process.</entry>
+        </row>
+        <row>
+          <entry>Cache TTL</entry>
+          <entry>300s</entry>
+          <entry>Time-to-live for cached responses before re-validation.</entry>
+        </row>
+        <row>
+          <entry>Retry Limit</entry>
+          <entry>3</entry>
+          <entry>Number of retry attempts before the operation is aborted.</entry>
+        </row>
+        </tbody>
+      </tgroup>
+    </table>
+  </refbody>
+</reference>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="ref-tt2pt7d9-008067" xml:lang="en-US">
+  <title>Idempotent rate limiting — monitor parameters</title>
+  <shortdesc>Reference for the configuration parameters used when you monitor a idempotent rate limiting deployment.</shortdesc>
+  <refbody>
+    <table>
+      <tgroup cols="3">
+        <colspec colname="param"/>
+        <colspec colname="default"/>
+        <colspec colname="desc"/>
+        <thead>
+          <row>
+            <entry>Parameter</entry>
+            <entry>Default</entry>
+            <entry>Description</entry>
+          </row>
+        </thead>
+        <tbody>
+        <row>
+          <entry>Connection Timeout</entry>
+          <entry>30s</entry>
+          <entry>Maximum wait time before a connection attempt fails.</entry>
+        </row>
+        <row>
+          <entry>Heap Size</entry>
+          <entry>2048m</entry>
+          <entry>JVM heap allocation for the service process.</entry>
+        </row>
+        <row>
+          <entry>Retry Limit</entry>
+          <entry>3</entry>
+          <entry>Number of retry attempts before the operation is aborted.</entry>
+        </row>
+        </tbody>
+      </tgroup>
+    </table>
+  </refbody>
+</reference>

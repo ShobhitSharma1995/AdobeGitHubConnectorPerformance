@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-8dl2k7q0-013322" xml:lang="en-US">
+  <title>Troubleshoot federated microservices</title>
+  <shortdesc>Follow these steps to troubleshoot the federated microservices component in your environment.</shortdesc>
+  <taskbody>
+    <steps>
+      <step><cmd>Notify the team via the operations channel that the change is live.</cmd></step>
+      <step><cmd>Enter the required parameters in the fields provided.</cmd></step>
+      <step><cmd>Check the audit log to confirm the action was recorded correctly.</cmd></step>
+    </steps>
+  </taskbody>
+</task>

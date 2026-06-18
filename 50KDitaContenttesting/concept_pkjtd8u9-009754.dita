@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-pkjtd8u9-009754" xml:lang="en-US">
+  <title>Overview of scalable message queuing automate patterns</title>
+  <shortdesc>This concept topic explains the principles behind scalable message queuing and how to automate it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Partitioning strategy directly impacts query performance at scale. Choose partition keys that distribute load evenly and avoid hot spots in the storage layer.</p>
+    <p>Secrets are stored in an encrypted vault and injected at runtime via environment variables. Never embed credentials directly in configuration files or container images.</p>
+    <section id="considerations-pkjtd8u9-009754">
+      <title>Key Considerations</title>
+      <p>When planning scalable message queuing deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the automate pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any automate operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

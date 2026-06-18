@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-1o1j0sz0-009929" xml:lang="en-US">
+  <title>How to optimize resilient service mesh</title>
+  <shortdesc>This concept topic explains the principles behind resilient service mesh and how to optimize it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Rate limiting is applied at the gateway level to protect downstream services from traffic spikes. Configure burst allowances carefully to avoid false throttling of legitimate clients.</p>
+    <p>Secrets are stored in an encrypted vault and injected at runtime via environment variables. Never embed credentials directly in configuration files or container images.</p>
+    <section id="considerations-1o1j0sz0-009929">
+      <title>Key Considerations</title>
+      <p>When planning resilient service mesh deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the optimize pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any optimize operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

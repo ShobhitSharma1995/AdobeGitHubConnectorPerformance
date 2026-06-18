@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-5zhn84jq-005169" xml:lang="en-US">
+  <title>Optimize resilient database indexing</title>
+  <shortdesc>Follow these steps to optimize the resilient database indexing component in your environment.</shortdesc>
+  <taskbody>
+  <prereq>Ensure you have administrator access and that the database indexing service is running before proceeding.</prereq>
+    <steps>
+      <step><cmd>Verify the operation completed successfully by checking the status indicator.</cmd></step>
+      <step><cmd>Review the summary and click <uicontrol>Apply</uicontrol> to save changes.</cmd></step>
+      <step><cmd>Save the configuration file and restart the service to apply updates.</cmd></step>
+      <step><cmd>Navigate to the configuration panel and select the target environment.</cmd></step>
+      <step><cmd>Log in to the administration console using your credentials.</cmd></step>
+    </steps>
+  <result>The resilient database indexing is now configured. Verify the status in the monitoring dashboard.</result>
+  </taskbody>
+</task>

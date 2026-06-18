@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-vq2fi8v9-002448" xml:lang="en-US">
+  <title>Federated event streaming automate guide</title>
+  <shortdesc>This concept topic explains the principles behind federated event streaming and how to automate it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>The configuration requires careful attention to resource limits and timeout values. Incorrect settings may lead to degraded throughput or connection pool exhaustion under sustained load conditions.</p>
+    <p>Schema changes follow a backward-compatible evolution policy. Additive changes are deployed independently; breaking changes require coordinated versioning across all consumers.</p>
+    <section id="considerations-vq2fi8v9-002448">
+      <title>Key Considerations</title>
+      <p>When planning federated event streaming deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the automate pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any automate operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

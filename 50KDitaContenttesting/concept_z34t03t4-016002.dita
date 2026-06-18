@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-z34t03t4-016002" xml:lang="en-US">
+  <title>Api integration synchronize reference</title>
+  <shortdesc>This concept topic explains the principles behind high-availability API integration and how to synchronize it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>The configuration requires careful attention to resource limits and timeout values. Incorrect settings may lead to degraded throughput or connection pool exhaustion under sustained load conditions.</p>
+    <p>Partitioning strategy directly impacts query performance at scale. Choose partition keys that distribute load evenly and avoid hot spots in the storage layer.</p>
+    <section id="considerations-z34t03t4-016002">
+      <title>Key Considerations</title>
+      <p>When planning high-availability API integration deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the synchronize pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any synchronize operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

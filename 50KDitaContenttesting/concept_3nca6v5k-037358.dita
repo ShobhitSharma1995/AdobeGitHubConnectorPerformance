@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-3nca6v5k-037358" xml:lang="en-US">
+  <title>How to troubleshoot clustered cache invalidation</title>
+  <shortdesc>This concept topic explains the principles behind clustered cache invalidation and how to troubleshoot it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Partitioning strategy directly impacts query performance at scale. Choose partition keys that distribute load evenly and avoid hot spots in the storage layer.</p>
+  </conbody>
+</concept>

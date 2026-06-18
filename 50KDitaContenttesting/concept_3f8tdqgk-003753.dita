@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-3f8tdqgk-003753" xml:lang="en-US">
+  <title>Overview of event-driven API integration synchronize patterns</title>
+  <shortdesc>This concept topic explains the principles behind event-driven API integration and how to synchronize it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Schema changes follow a backward-compatible evolution policy. Additive changes are deployed independently; breaking changes require coordinated versioning across all consumers.</p>
+    <p>Authentication tokens are short-lived and must be refreshed before expiry. Implement a background refresh mechanism to avoid disruption during peak traffic windows.</p>
+    <section id="considerations-3f8tdqgk-003753">
+      <title>Key Considerations</title>
+      <p>When planning event-driven API integration deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the synchronize pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any synchronize operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

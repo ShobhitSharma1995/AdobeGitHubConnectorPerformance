@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-k1ywwzqv-018571" xml:lang="en-US">
+  <title>Synchronize scalable content management systems</title>
+  <shortdesc>This concept topic explains the principles behind scalable content management and how to synchronize it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Schema changes follow a backward-compatible evolution policy. Additive changes are deployed independently; breaking changes require coordinated versioning across all consumers.</p>
+    <p>Monitoring should be enabled at the service boundary to capture latency percentiles, error rates, and throughput metrics. These signals are essential for capacity planning and incident response.</p>
+    <section id="considerations-k1ywwzqv-018571">
+      <title>Key Considerations</title>
+      <p>When planning scalable content management deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the synchronize pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any synchronize operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

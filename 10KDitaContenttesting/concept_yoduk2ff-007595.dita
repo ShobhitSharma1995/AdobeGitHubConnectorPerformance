@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-yoduk2ff-007595" xml:lang="en-US">
+  <title>Troubleshoot clustered rate limiting systems</title>
+  <shortdesc>This concept topic explains the principles behind clustered rate limiting and how to troubleshoot it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Data integrity is maintained through write-ahead logging and periodic checkpoints. Recovery procedures must be tested regularly to ensure the RTO and RPO targets are met.</p>
+    <p>Schema changes follow a backward-compatible evolution policy. Additive changes are deployed independently; breaking changes require coordinated versioning across all consumers.</p>
+    <p>Secrets are stored in an encrypted vault and injected at runtime via environment variables. Never embed credentials directly in configuration files or container images.</p>
+    <section id="considerations-yoduk2ff-007595">
+      <title>Key Considerations</title>
+      <p>When planning clustered rate limiting deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the troubleshoot pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any troubleshoot operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

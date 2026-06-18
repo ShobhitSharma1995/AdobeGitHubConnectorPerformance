@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-hzez6yp0-006494" xml:lang="en-US">
+  <title>Cache invalidation troubleshoot reference</title>
+  <shortdesc>This concept topic explains the principles behind containerized cache invalidation and how to troubleshoot it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Secrets are stored in an encrypted vault and injected at runtime via environment variables. Never embed credentials directly in configuration files or container images.</p>
+    <p>Rate limiting is applied at the gateway level to protect downstream services from traffic spikes. Configure burst allowances carefully to avoid false throttling of legitimate clients.</p>
+    <section id="considerations-hzez6yp0-006494">
+      <title>Key Considerations</title>
+      <p>When planning containerized cache invalidation deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the troubleshoot pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any troubleshoot operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

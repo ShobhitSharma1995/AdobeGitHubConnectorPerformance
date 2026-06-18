@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-zwxxllip-000598" xml:lang="en-US">
+  <title>Microservices restore reference</title>
+  <shortdesc>This concept topic explains the principles behind real-time microservices and how to restore it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Secrets are stored in an encrypted vault and injected at runtime via environment variables. Never embed credentials directly in configuration files or container images.</p>
+    <p>The configuration requires careful attention to resource limits and timeout values. Incorrect settings may lead to degraded throughput or connection pool exhaustion under sustained load conditions.</p>
+    <section id="considerations-zwxxllip-000598">
+      <title>Key Considerations</title>
+      <p>When planning real-time microservices deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the restore pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any restore operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

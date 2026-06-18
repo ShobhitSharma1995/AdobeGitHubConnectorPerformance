@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-h1jx1eii-029188" xml:lang="en-US">
+  <title>Automate resilient rate limiting systems</title>
+  <shortdesc>This concept topic explains the principles behind resilient rate limiting and how to automate it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Health checks are registered at startup and polled every thirty seconds. A failing health check triggers automatic removal from the load balancer pool and alerts the on-call engineer.</p>
+    <p>Authentication tokens are short-lived and must be refreshed before expiry. Implement a background refresh mechanism to avoid disruption during peak traffic windows.</p>
+    <p>Schema changes follow a backward-compatible evolution policy. Additive changes are deployed independently; breaking changes require coordinated versioning across all consumers.</p>
+    <section id="considerations-h1jx1eii-029188">
+      <title>Key Considerations</title>
+      <p>When planning resilient rate limiting deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the automate pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any automate operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

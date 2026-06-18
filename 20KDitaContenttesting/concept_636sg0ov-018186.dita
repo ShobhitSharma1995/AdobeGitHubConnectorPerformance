@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-636sg0ov-018186" xml:lang="en-US">
+  <title>Event-driven CI/CD pipelines analyze guide</title>
+  <shortdesc>This concept topic explains the principles behind event-driven CI/CD pipelines and how to analyze it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Schema changes follow a backward-compatible evolution policy. Additive changes are deployed independently; breaking changes require coordinated versioning across all consumers.</p>
+    <p>Authentication tokens are short-lived and must be refreshed before expiry. Implement a background refresh mechanism to avoid disruption during peak traffic windows.</p>
+    <section id="considerations-636sg0ov-018186">
+      <title>Key Considerations</title>
+      <p>When planning event-driven CI/CD pipelines deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the analyze pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any analyze operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

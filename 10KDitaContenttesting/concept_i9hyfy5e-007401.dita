@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-i9hyfy5e-007401" xml:lang="en-US">
+  <title>Scalable data migration analyze guide</title>
+  <shortdesc>This concept topic explains the principles behind scalable data migration and how to analyze it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Monitoring should be enabled at the service boundary to capture latency percentiles, error rates, and throughput metrics. These signals are essential for capacity planning and incident response.</p>
+    <p>Secrets are stored in an encrypted vault and injected at runtime via environment variables. Never embed credentials directly in configuration files or container images.</p>
+    <p>Schema changes follow a backward-compatible evolution policy. Additive changes are deployed independently; breaking changes require coordinated versioning across all consumers.</p>
+    <section id="considerations-i9hyfy5e-007401">
+      <title>Key Considerations</title>
+      <p>When planning scalable data migration deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the analyze pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any analyze operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

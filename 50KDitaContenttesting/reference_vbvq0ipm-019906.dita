@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="ref-vbvq0ipm-019906" xml:lang="en-US">
+  <title>Distributed observability — manage parameters</title>
+  <shortdesc>Reference for the configuration parameters used when you manage a distributed observability deployment.</shortdesc>
+  <refbody>
+    <table>
+      <tgroup cols="3">
+        <colspec colname="param"/>
+        <colspec colname="default"/>
+        <colspec colname="desc"/>
+        <thead>
+          <row>
+            <entry>Parameter</entry>
+            <entry>Default</entry>
+            <entry>Description</entry>
+          </row>
+        </thead>
+        <tbody>
+        <row>
+          <entry>Idle Timeout</entry>
+          <entry>600s</entry>
+          <entry>Duration before an idle connection is released.</entry>
+        </row>
+        <row>
+          <entry>Heap Size</entry>
+          <entry>2048m</entry>
+          <entry>JVM heap allocation for the service process.</entry>
+        </row>
+        <row>
+          <entry>Sync Interval</entry>
+          <entry>60s</entry>
+          <entry>Frequency of background synchronization jobs.</entry>
+        </row>
+        </tbody>
+      </tgroup>
+    </table>
+  </refbody>
+</reference>

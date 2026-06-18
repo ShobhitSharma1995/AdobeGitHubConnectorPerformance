@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-fxrup3l6-006959" xml:lang="en-US">
+  <title>Overview of high-availability event streaming analyze patterns</title>
+  <shortdesc>This concept topic explains the principles behind high-availability event streaming and how to analyze it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Health checks are registered at startup and polled every thirty seconds. A failing health check triggers automatic removal from the load balancer pool and alerts the on-call engineer.</p>
+    <p>Schema changes follow a backward-compatible evolution policy. Additive changes are deployed independently; breaking changes require coordinated versioning across all consumers.</p>
+    <section id="considerations-fxrup3l6-006959">
+      <title>Key Considerations</title>
+      <p>When planning high-availability event streaming deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the analyze pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any analyze operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

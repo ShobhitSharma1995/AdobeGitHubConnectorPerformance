@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-4b5q4zvt-004415" xml:lang="en-US">
+  <title>Overview of containerized data migration secure patterns</title>
+  <shortdesc>This concept topic explains the principles behind containerized data migration and how to secure it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Rate limiting is applied at the gateway level to protect downstream services from traffic spikes. Configure burst allowances carefully to avoid false throttling of legitimate clients.</p>
+  </conbody>
+</concept>

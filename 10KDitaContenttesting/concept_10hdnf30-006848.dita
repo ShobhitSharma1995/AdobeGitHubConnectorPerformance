@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-10hdnf30-006848" xml:lang="en-US">
+  <title>Overview of resilient cloud infrastructure restore patterns</title>
+  <shortdesc>This concept topic explains the principles behind resilient cloud infrastructure and how to restore it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Secrets are stored in an encrypted vault and injected at runtime via environment variables. Never embed credentials directly in configuration files or container images.</p>
+    <p>This component provides a robust mechanism for handling large-scale data operations across distributed environments. It ensures consistency and reliability through well-defined transactional boundaries and retry semantics.</p>
+    <p>Partitioning strategy directly impacts query performance at scale. Choose partition keys that distribute load evenly and avoid hot spots in the storage layer.</p>
+    <section id="considerations-10hdnf30-006848">
+      <title>Key Considerations</title>
+      <p>When planning resilient cloud infrastructure deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the restore pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any restore operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

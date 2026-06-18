@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-rskxms1a-006962" xml:lang="en-US">
+  <title>Analyze real-time performance tuning</title>
+  <shortdesc>Follow these steps to analyze the real-time performance tuning component in your environment.</shortdesc>
+  <taskbody>
+  <prereq>Ensure you have administrator access and that the performance tuning service is running before proceeding.</prereq>
+    <steps>
+      <step><cmd>Run a connectivity test to confirm the endpoint is reachable.</cmd></step>
+      <step><cmd>Notify the team via the operations channel that the change is live.</cmd></step>
+      <step><cmd>Enter the required parameters in the fields provided.</cmd></step>
+      <step><cmd>Check the audit log to confirm the action was recorded correctly.</cmd></step>
+      <step><cmd>Verify the operation completed successfully by checking the status indicator.</cmd></step>
+      <step><cmd>Save the configuration file and restart the service to apply updates.</cmd></step>
+    </steps>
+  <result>The real-time performance tuning is now configured. Verify the status in the monitoring dashboard.</result>
+  </taskbody>
+</task>
