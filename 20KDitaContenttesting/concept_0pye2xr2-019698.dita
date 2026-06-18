@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-0pye2xr2-019698" xml:lang="en-US">
+  <title>Manage clustered rate limiting systems</title>
+  <shortdesc>This concept topic explains the principles behind clustered rate limiting and how to manage it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Authentication tokens are short-lived and must be refreshed before expiry. Implement a background refresh mechanism to avoid disruption during peak traffic windows.</p>
+    <p>Data integrity is maintained through write-ahead logging and periodic checkpoints. Recovery procedures must be tested regularly to ensure the RTO and RPO targets are met.</p>
+    <p>Rate limiting is applied at the gateway level to protect downstream services from traffic spikes. Configure burst allowances carefully to avoid false throttling of legitimate clients.</p>
+    <section id="considerations-0pye2xr2-019698">
+      <title>Key Considerations</title>
+      <p>When planning clustered rate limiting deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the manage pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any manage operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

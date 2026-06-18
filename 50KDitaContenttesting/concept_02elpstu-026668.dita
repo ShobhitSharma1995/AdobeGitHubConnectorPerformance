@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-02elpstu-026668" xml:lang="en-US">
+  <title>Ci/cd pipelines synchronize reference</title>
+  <shortdesc>This concept topic explains the principles behind stateless CI/CD pipelines and how to synchronize it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>This component provides a robust mechanism for handling large-scale data operations across distributed environments. It ensures consistency and reliability through well-defined transactional boundaries and retry semantics.</p>
+  </conbody>
+</concept>

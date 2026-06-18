@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-9j1u7mio-026333" xml:lang="en-US">
+  <title>Monitor fault-tolerant container orchestration</title>
+  <shortdesc>Follow these steps to monitor the fault-tolerant container orchestration component in your environment.</shortdesc>
+  <taskbody>
+    <steps>
+      <step><cmd>Run a connectivity test to confirm the endpoint is reachable.</cmd></step>
+      <step><cmd>Review the summary and click <uicontrol>Apply</uicontrol> to save changes.</cmd></step>
+      <step><cmd>Enter the required parameters in the fields provided.</cmd></step>
+    </steps>
+  </taskbody>
+</task>

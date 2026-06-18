@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-xkn38tob-006064" xml:lang="en-US">
+  <title>Provision event-driven microservices systems</title>
+  <shortdesc>This concept topic explains the principles behind event-driven microservices and how to provision it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>This component provides a robust mechanism for handling large-scale data operations across distributed environments. It ensures consistency and reliability through well-defined transactional boundaries and retry semantics.</p>
+    <p>Schema changes follow a backward-compatible evolution policy. Additive changes are deployed independently; breaking changes require coordinated versioning across all consumers.</p>
+    <section id="considerations-xkn38tob-006064">
+      <title>Key Considerations</title>
+      <p>When planning event-driven microservices deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the provision pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any provision operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

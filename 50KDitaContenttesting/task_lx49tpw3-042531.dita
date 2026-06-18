@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-lx49tpw3-042531" xml:lang="en-US">
+  <title>Synchronize clustered user authentication</title>
+  <shortdesc>Follow these steps to synchronize the clustered user authentication component in your environment.</shortdesc>
+  <taskbody>
+    <steps>
+      <step><cmd>Click <uicontrol>Add</uicontrol> to open the new resource dialog.</cmd></step>
+      <step><cmd>Log in to the administration console using your credentials.</cmd></step>
+      <step><cmd>Navigate to the configuration panel and select the target environment.</cmd></step>
+    </steps>
+  </taskbody>
+</task>

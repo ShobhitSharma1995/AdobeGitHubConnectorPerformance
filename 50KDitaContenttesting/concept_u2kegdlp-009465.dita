@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-u2kegdlp-009465" xml:lang="en-US">
+  <title>How to deploy federated message queuing</title>
+  <shortdesc>This concept topic explains the principles behind federated message queuing and how to deploy it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Partitioning strategy directly impacts query performance at scale. Choose partition keys that distribute load evenly and avoid hot spots in the storage layer.</p>
+  </conbody>
+</concept>

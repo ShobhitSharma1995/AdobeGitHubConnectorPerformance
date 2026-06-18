@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-fnqr552p-019615" xml:lang="en-US">
+  <title>Overview of resilient container orchestration audit patterns</title>
+  <shortdesc>This concept topic explains the principles behind resilient container orchestration and how to audit it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Monitoring should be enabled at the service boundary to capture latency percentiles, error rates, and throughput metrics. These signals are essential for capacity planning and incident response.</p>
+    <p>Health checks are registered at startup and polled every thirty seconds. A failing health check triggers automatic removal from the load balancer pool and alerts the on-call engineer.</p>
+    <section id="considerations-fnqr552p-019615">
+      <title>Key Considerations</title>
+      <p>When planning resilient container orchestration deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the audit pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any audit operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

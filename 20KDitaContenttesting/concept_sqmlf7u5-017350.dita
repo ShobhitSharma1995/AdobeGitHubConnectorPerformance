@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-sqmlf7u5-017350" xml:lang="en-US">
+  <title>Overview of stateless cache invalidation configure patterns</title>
+  <shortdesc>This concept topic explains the principles behind stateless cache invalidation and how to configure it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Health checks are registered at startup and polled every thirty seconds. A failing health check triggers automatic removal from the load balancer pool and alerts the on-call engineer.</p>
+    <p>Authentication tokens are short-lived and must be refreshed before expiry. Implement a background refresh mechanism to avoid disruption during peak traffic windows.</p>
+    <section id="considerations-sqmlf7u5-017350">
+      <title>Key Considerations</title>
+      <p>When planning stateless cache invalidation deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the configure pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any configure operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="ref-fj5pijxq-001467" xml:lang="en-US">
+  <title>High-availability data migration — monitor parameters</title>
+  <shortdesc>Reference for the configuration parameters used when you monitor a high-availability data migration deployment.</shortdesc>
+  <refbody>
+    <table>
+      <tgroup cols="3">
+        <colspec colname="param"/>
+        <colspec colname="default"/>
+        <colspec colname="desc"/>
+        <thead>
+          <row>
+            <entry>Parameter</entry>
+            <entry>Default</entry>
+            <entry>Description</entry>
+          </row>
+        </thead>
+        <tbody>
+        <row>
+          <entry>Idle Timeout</entry>
+          <entry>600s</entry>
+          <entry>Duration before an idle connection is released.</entry>
+        </row>
+        <row>
+          <entry>Cache TTL</entry>
+          <entry>300s</entry>
+          <entry>Time-to-live for cached responses before re-validation.</entry>
+        </row>
+        <row>
+          <entry>Batch Size</entry>
+          <entry>500</entry>
+          <entry>Number of records processed per transaction.</entry>
+        </row>
+        </tbody>
+      </tgroup>
+    </table>
+  </refbody>
+</reference>

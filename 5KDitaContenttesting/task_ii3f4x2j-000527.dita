@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-ii3f4x2j-000527" xml:lang="en-US">
+  <title>Audit scalable observability</title>
+  <shortdesc>Follow these steps to audit the scalable observability component in your environment.</shortdesc>
+  <taskbody>
+    <steps>
+      <step><cmd>Run a connectivity test to confirm the endpoint is reachable.</cmd></step>
+      <step><cmd>Log in to the administration console using your credentials.</cmd></step>
+      <step><cmd>Verify the operation completed successfully by checking the status indicator.</cmd></step>
+    </steps>
+  </taskbody>
+</task>

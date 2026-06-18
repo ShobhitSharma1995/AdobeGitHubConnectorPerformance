@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-ssa8mcel-008551" xml:lang="en-US">
+  <title>Secure distributed CI/CD pipelines</title>
+  <shortdesc>Follow these steps to secure the distributed CI/CD pipelines component in your environment.</shortdesc>
+  <taskbody>
+    <steps>
+      <step><cmd>Navigate to the configuration panel and select the target environment.</cmd></step>
+      <step><cmd>Check the audit log to confirm the action was recorded correctly.</cmd></step>
+      <step><cmd>Notify the team via the operations channel that the change is live.</cmd></step>
+    </steps>
+  </taskbody>
+</task>

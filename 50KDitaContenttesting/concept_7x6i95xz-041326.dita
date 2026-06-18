@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-7x6i95xz-041326" xml:lang="en-US">
+  <title>Overview of clustered network security upgrade patterns</title>
+  <shortdesc>This concept topic explains the principles behind clustered network security and how to upgrade it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Rate limiting is applied at the gateway level to protect downstream services from traffic spikes. Configure burst allowances carefully to avoid false throttling of legitimate clients.</p>
+  </conbody>
+</concept>

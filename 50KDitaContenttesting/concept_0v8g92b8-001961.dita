@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-0v8g92b8-001961" xml:lang="en-US">
+  <title>Troubleshoot distributed content management systems</title>
+  <shortdesc>This concept topic explains the principles behind distributed content management and how to troubleshoot it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Data integrity is maintained through write-ahead logging and periodic checkpoints. Recovery procedures must be tested regularly to ensure the RTO and RPO targets are met.</p>
+  </conbody>
+</concept>

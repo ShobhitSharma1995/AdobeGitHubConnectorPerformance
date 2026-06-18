@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-7853imwy-007231" xml:lang="en-US">
+  <title>Event-driven user authentication integrate guide</title>
+  <shortdesc>This concept topic explains the principles behind event-driven user authentication and how to integrate it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Partitioning strategy directly impacts query performance at scale. Choose partition keys that distribute load evenly and avoid hot spots in the storage layer.</p>
+  </conbody>
+</concept>

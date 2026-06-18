@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="ref-xf2s4hfk-037712" xml:lang="en-US">
+  <title>Real-time data migration — integrate parameters</title>
+  <shortdesc>Reference for the configuration parameters used when you integrate a real-time data migration deployment.</shortdesc>
+  <refbody>
+    <table>
+      <tgroup cols="3">
+        <colspec colname="param"/>
+        <colspec colname="default"/>
+        <colspec colname="desc"/>
+        <thead>
+          <row>
+            <entry>Parameter</entry>
+            <entry>Default</entry>
+            <entry>Description</entry>
+          </row>
+        </thead>
+        <tbody>
+        <row>
+          <entry>Thread Pool</entry>
+          <entry>20</entry>
+          <entry>Number of worker threads available for request processing.</entry>
+        </row>
+        <row>
+          <entry>Batch Size</entry>
+          <entry>500</entry>
+          <entry>Number of records processed per transaction.</entry>
+        </row>
+        <row>
+          <entry>Log Level</entry>
+          <entry>INFO</entry>
+          <entry>Verbosity of the service log output.</entry>
+        </row>
+        </tbody>
+      </tgroup>
+    </table>
+  </refbody>
+</reference>

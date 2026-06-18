@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-6skr9wy4-019624" xml:lang="en-US">
+  <title>Rate limiting provision reference</title>
+  <shortdesc>This concept topic explains the principles behind federated rate limiting and how to provision it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Monitoring should be enabled at the service boundary to capture latency percentiles, error rates, and throughput metrics. These signals are essential for capacity planning and incident response.</p>
+  </conbody>
+</concept>

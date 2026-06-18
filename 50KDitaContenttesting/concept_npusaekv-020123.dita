@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-npusaekv-020123" xml:lang="en-US">
+  <title>Overview of asynchronous message queuing audit patterns</title>
+  <shortdesc>This concept topic explains the principles behind asynchronous message queuing and how to audit it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>The configuration requires careful attention to resource limits and timeout values. Incorrect settings may lead to degraded throughput or connection pool exhaustion under sustained load conditions.</p>
+    <p>Secrets are stored in an encrypted vault and injected at runtime via environment variables. Never embed credentials directly in configuration files or container images.</p>
+    <section id="considerations-npusaekv-020123">
+      <title>Key Considerations</title>
+      <p>When planning asynchronous message queuing deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the audit pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any audit operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

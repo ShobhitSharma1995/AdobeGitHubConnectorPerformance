@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-78oqka5q-000548" xml:lang="en-US">
+  <title>How to manage high-availability data migration</title>
+  <shortdesc>This concept topic explains the principles behind high-availability data migration and how to manage it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Data integrity is maintained through write-ahead logging and periodic checkpoints. Recovery procedures must be tested regularly to ensure the RTO and RPO targets are met.</p>
+  </conbody>
+</concept>

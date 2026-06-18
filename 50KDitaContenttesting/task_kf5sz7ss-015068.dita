@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-kf5sz7ss-015068" xml:lang="en-US">
+  <title>Configure serverless message queuing</title>
+  <shortdesc>Follow these steps to configure the serverless message queuing component in your environment.</shortdesc>
+  <taskbody>
+    <steps>
+      <step><cmd>Check the audit log to confirm the action was recorded correctly.</cmd></step>
+      <step><cmd>Review the summary and click <uicontrol>Apply</uicontrol> to save changes.</cmd></step>
+      <step><cmd>Enter the required parameters in the fields provided.</cmd></step>
+    </steps>
+  </taskbody>
+</task>

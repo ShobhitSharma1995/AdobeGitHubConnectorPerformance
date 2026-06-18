@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-7fg8e299-023620" xml:lang="en-US">
+  <title>Validate high-availability cache invalidation</title>
+  <shortdesc>Follow these steps to validate the high-availability cache invalidation component in your environment.</shortdesc>
+  <taskbody>
+    <steps>
+      <step><cmd>Save the configuration file and restart the service to apply updates.</cmd></step>
+      <step><cmd>Click <uicontrol>Add</uicontrol> to open the new resource dialog.</cmd></step>
+      <step><cmd>Navigate to the configuration panel and select the target environment.</cmd></step>
+    </steps>
+  </taskbody>
+</task>

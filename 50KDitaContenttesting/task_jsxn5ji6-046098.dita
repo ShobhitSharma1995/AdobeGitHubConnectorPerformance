@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-jsxn5ji6-046098" xml:lang="en-US">
+  <title>Synchronize serverless CI/CD pipelines</title>
+  <shortdesc>Follow these steps to synchronize the serverless CI/CD pipelines component in your environment.</shortdesc>
+  <taskbody>
+    <steps>
+      <step><cmd>Navigate to the configuration panel and select the target environment.</cmd></step>
+      <step><cmd>Run a connectivity test to confirm the endpoint is reachable.</cmd></step>
+      <step><cmd>Save the configuration file and restart the service to apply updates.</cmd></step>
+    </steps>
+  </taskbody>
+</task>

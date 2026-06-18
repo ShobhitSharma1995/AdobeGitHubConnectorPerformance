@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-i0j3kzeq-028628" xml:lang="en-US">
+  <title>Troubleshoot containerized content management</title>
+  <shortdesc>Follow these steps to troubleshoot the containerized content management component in your environment.</shortdesc>
+  <taskbody>
+  <prereq>Ensure you have administrator access and that the content management service is running before proceeding.</prereq>
+    <steps>
+      <step><cmd>Click <uicontrol>Add</uicontrol> to open the new resource dialog.</cmd></step>
+      <step><cmd>Navigate to the configuration panel and select the target environment.</cmd></step>
+      <step><cmd>Run a connectivity test to confirm the endpoint is reachable.</cmd></step>
+      <step><cmd>Log in to the administration console using your credentials.</cmd></step>
+      <step><cmd>Notify the team via the operations channel that the change is live.</cmd></step>
+    </steps>
+  <result>The containerized content management is now configured. Verify the status in the monitoring dashboard.</result>
+  </taskbody>
+</task>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-u7uf2lsk-012620" xml:lang="en-US">
+  <title>Configure stateless content management systems</title>
+  <shortdesc>This concept topic explains the principles behind stateless content management and how to configure it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Secrets are stored in an encrypted vault and injected at runtime via environment variables. Never embed credentials directly in configuration files or container images.</p>
+  </conbody>
+</concept>

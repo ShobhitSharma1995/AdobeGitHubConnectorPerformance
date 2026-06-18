@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-rn4flhw3-000964" xml:lang="en-US">
+  <title>Schema evolution migrate reference</title>
+  <shortdesc>This concept topic explains the principles behind serverless schema evolution and how to migrate it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Rate limiting is applied at the gateway level to protect downstream services from traffic spikes. Configure burst allowances carefully to avoid false throttling of legitimate clients.</p>
+    <p>Monitoring should be enabled at the service boundary to capture latency percentiles, error rates, and throughput metrics. These signals are essential for capacity planning and incident response.</p>
+    <section id="considerations-rn4flhw3-000964">
+      <title>Key Considerations</title>
+      <p>When planning serverless schema evolution deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the migrate pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any migrate operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="ref-bjp9yly2-000548" xml:lang="en-US">
+  <title>Fault-tolerant data migration — scale parameters</title>
+  <shortdesc>Reference for the configuration parameters used when you scale a fault-tolerant data migration deployment.</shortdesc>
+  <refbody>
+    <table>
+      <tgroup cols="3">
+        <colspec colname="param"/>
+        <colspec colname="default"/>
+        <colspec colname="desc"/>
+        <thead>
+          <row>
+            <entry>Parameter</entry>
+            <entry>Default</entry>
+            <entry>Description</entry>
+          </row>
+        </thead>
+        <tbody>
+        <row>
+          <entry>Log Level</entry>
+          <entry>INFO</entry>
+          <entry>Verbosity of the service log output.</entry>
+        </row>
+        <row>
+          <entry>Idle Timeout</entry>
+          <entry>600s</entry>
+          <entry>Duration before an idle connection is released.</entry>
+        </row>
+        <row>
+          <entry>Max Pool Size</entry>
+          <entry>50</entry>
+          <entry>Upper bound on concurrent database connections.</entry>
+        </row>
+        </tbody>
+      </tgroup>
+    </table>
+  </refbody>
+</reference>

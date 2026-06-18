@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-zumv70ua-012577" xml:lang="en-US">
+  <title>Optimize real-time cloud infrastructure</title>
+  <shortdesc>Follow these steps to optimize the real-time cloud infrastructure component in your environment.</shortdesc>
+  <taskbody>
+  <prereq>Ensure you have administrator access and that the cloud infrastructure service is running before proceeding.</prereq>
+    <steps>
+      <step><cmd>Verify the operation completed successfully by checking the status indicator.</cmd></step>
+      <step><cmd>Navigate to the configuration panel and select the target environment.</cmd></step>
+      <step><cmd>Review the summary and click <uicontrol>Apply</uicontrol> to save changes.</cmd></step>
+      <step><cmd>Run a connectivity test to confirm the endpoint is reachable.</cmd></step>
+      <step><cmd>Enter the required parameters in the fields provided.</cmd></step>
+    </steps>
+  <result>The real-time cloud infrastructure is now configured. Verify the status in the monitoring dashboard.</result>
+  </taskbody>
+</task>

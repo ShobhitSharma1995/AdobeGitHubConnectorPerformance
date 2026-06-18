@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-zdn0ep8r-000165" xml:lang="en-US">
+  <title>Fault-tolerant event streaming secure guide</title>
+  <shortdesc>This concept topic explains the principles behind fault-tolerant event streaming and how to secure it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>This component provides a robust mechanism for handling large-scale data operations across distributed environments. It ensures consistency and reliability through well-defined transactional boundaries and retry semantics.</p>
+    <p>Rate limiting is applied at the gateway level to protect downstream services from traffic spikes. Configure burst allowances carefully to avoid false throttling of legitimate clients.</p>
+    <section id="considerations-zdn0ep8r-000165">
+      <title>Key Considerations</title>
+      <p>When planning fault-tolerant event streaming deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the secure pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any secure operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-g592e4uc-000154" xml:lang="en-US">
+  <title>Upgrade stateless data migration</title>
+  <shortdesc>Follow these steps to upgrade the stateless data migration component in your environment.</shortdesc>
+  <taskbody>
+    <steps>
+      <step><cmd>Enter the required parameters in the fields provided.</cmd></step>
+      <step><cmd>Click <uicontrol>Add</uicontrol> to open the new resource dialog.</cmd></step>
+      <step><cmd>Notify the team via the operations channel that the change is live.</cmd></step>
+    </steps>
+  </taskbody>
+</task>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-d8twvm78-014582" xml:lang="en-US">
+  <title>Overview of high-availability user authentication audit patterns</title>
+  <shortdesc>This concept topic explains the principles behind high-availability user authentication and how to audit it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Authentication tokens are short-lived and must be refreshed before expiry. Implement a background refresh mechanism to avoid disruption during peak traffic windows.</p>
+    <p>Data integrity is maintained through write-ahead logging and periodic checkpoints. Recovery procedures must be tested regularly to ensure the RTO and RPO targets are met.</p>
+    <section id="considerations-d8twvm78-014582">
+      <title>Key Considerations</title>
+      <p>When planning high-availability user authentication deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the audit pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any audit operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

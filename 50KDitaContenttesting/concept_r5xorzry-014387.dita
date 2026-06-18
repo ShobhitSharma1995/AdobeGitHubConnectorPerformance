@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-r5xorzry-014387" xml:lang="en-US">
+  <title>Ci/cd pipelines upgrade reference</title>
+  <shortdesc>This concept topic explains the principles behind event-driven CI/CD pipelines and how to upgrade it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Partitioning strategy directly impacts query performance at scale. Choose partition keys that distribute load evenly and avoid hot spots in the storage layer.</p>
+    <p>Secrets are stored in an encrypted vault and injected at runtime via environment variables. Never embed credentials directly in configuration files or container images.</p>
+    <p>Schema changes follow a backward-compatible evolution policy. Additive changes are deployed independently; breaking changes require coordinated versioning across all consumers.</p>
+    <section id="considerations-r5xorzry-014387">
+      <title>Key Considerations</title>
+      <p>When planning event-driven CI/CD pipelines deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the upgrade pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any upgrade operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

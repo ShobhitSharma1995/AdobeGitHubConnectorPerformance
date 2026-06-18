@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-onpgkd7h-004985" xml:lang="en-US">
+  <title>How to scale stateless service mesh</title>
+  <shortdesc>This concept topic explains the principles behind stateless service mesh and how to scale it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Monitoring should be enabled at the service boundary to capture latency percentiles, error rates, and throughput metrics. These signals are essential for capacity planning and incident response.</p>
+    <p>Partitioning strategy directly impacts query performance at scale. Choose partition keys that distribute load evenly and avoid hot spots in the storage layer.</p>
+    <section id="considerations-onpgkd7h-004985">
+      <title>Key Considerations</title>
+      <p>When planning stateless service mesh deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the scale pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any scale operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

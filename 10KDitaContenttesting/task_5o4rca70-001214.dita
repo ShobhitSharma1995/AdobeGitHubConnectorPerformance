@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-5o4rca70-001214" xml:lang="en-US">
+  <title>Synchronize clustered data migration</title>
+  <shortdesc>Follow these steps to synchronize the clustered data migration component in your environment.</shortdesc>
+  <taskbody>
+  <prereq>Ensure you have administrator access and that the data migration service is running before proceeding.</prereq>
+    <steps>
+      <step><cmd>Check the audit log to confirm the action was recorded correctly.</cmd></step>
+      <step><cmd>Verify the operation completed successfully by checking the status indicator.</cmd></step>
+      <step><cmd>Click <uicontrol>Add</uicontrol> to open the new resource dialog.</cmd></step>
+      <step><cmd>Enter the required parameters in the fields provided.</cmd></step>
+      <step><cmd>Review the summary and click <uicontrol>Apply</uicontrol> to save changes.</cmd></step>
+    </steps>
+  <result>The clustered data migration is now configured. Verify the status in the monitoring dashboard.</result>
+  </taskbody>
+</task>

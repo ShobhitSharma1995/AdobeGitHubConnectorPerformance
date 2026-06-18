@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-fuxbzxax-042885" xml:lang="en-US">
+  <title>Monitor encrypted disaster recovery systems</title>
+  <shortdesc>This concept topic explains the principles behind encrypted disaster recovery and how to monitor it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Data integrity is maintained through write-ahead logging and periodic checkpoints. Recovery procedures must be tested regularly to ensure the RTO and RPO targets are met.</p>
+    <p>Authentication tokens are short-lived and must be refreshed before expiry. Implement a background refresh mechanism to avoid disruption during peak traffic windows.</p>
+    <section id="considerations-fuxbzxax-042885">
+      <title>Key Considerations</title>
+      <p>When planning encrypted disaster recovery deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the monitor pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any monitor operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

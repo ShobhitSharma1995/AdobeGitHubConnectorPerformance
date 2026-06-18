@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-g3u5uscn-012649" xml:lang="en-US">
+  <title>Validate scalable network security</title>
+  <shortdesc>Follow these steps to validate the scalable network security component in your environment.</shortdesc>
+  <taskbody>
+    <steps>
+      <step><cmd>Review the summary and click <uicontrol>Apply</uicontrol> to save changes.</cmd></step>
+      <step><cmd>Click <uicontrol>Add</uicontrol> to open the new resource dialog.</cmd></step>
+      <step><cmd>Enter the required parameters in the fields provided.</cmd></step>
+    </steps>
+  </taskbody>
+</task>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-d5c1i9y5-014460" xml:lang="en-US">
+  <title>Integrate federated microservices</title>
+  <shortdesc>Follow these steps to integrate the federated microservices component in your environment.</shortdesc>
+  <taskbody>
+    <steps>
+      <step><cmd>Enter the required parameters in the fields provided.</cmd></step>
+      <step><cmd>Notify the team via the operations channel that the change is live.</cmd></step>
+      <step><cmd>Save the configuration file and restart the service to apply updates.</cmd></step>
+    </steps>
+  </taskbody>
+</task>

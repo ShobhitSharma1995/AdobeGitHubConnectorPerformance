@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-uv5fameu-000743" xml:lang="en-US">
+  <title>Synchronize resilient service mesh systems</title>
+  <shortdesc>This concept topic explains the principles behind resilient service mesh and how to synchronize it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Authentication tokens are short-lived and must be refreshed before expiry. Implement a background refresh mechanism to avoid disruption during peak traffic windows.</p>
+  </conbody>
+</concept>

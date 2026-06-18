@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-lr5j37uk-047180" xml:lang="en-US">
+  <title>How to scale real-time message queuing</title>
+  <shortdesc>This concept topic explains the principles behind real-time message queuing and how to scale it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>The configuration requires careful attention to resource limits and timeout values. Incorrect settings may lead to degraded throughput or connection pool exhaustion under sustained load conditions.</p>
+    <p>Schema changes follow a backward-compatible evolution policy. Additive changes are deployed independently; breaking changes require coordinated versioning across all consumers.</p>
+    <section id="considerations-lr5j37uk-047180">
+      <title>Key Considerations</title>
+      <p>When planning real-time message queuing deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the scale pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any scale operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

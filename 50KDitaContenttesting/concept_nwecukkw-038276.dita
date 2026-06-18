@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-nwecukkw-038276" xml:lang="en-US">
+  <title>How to secure asynchronous network security</title>
+  <shortdesc>This concept topic explains the principles behind asynchronous network security and how to secure it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Secrets are stored in an encrypted vault and injected at runtime via environment variables. Never embed credentials directly in configuration files or container images.</p>
+    <p>Schema changes follow a backward-compatible evolution policy. Additive changes are deployed independently; breaking changes require coordinated versioning across all consumers.</p>
+    <section id="considerations-nwecukkw-038276">
+      <title>Key Considerations</title>
+      <p>When planning asynchronous network security deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the secure pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any secure operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

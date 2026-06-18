@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-s2kpmxhm-003425" xml:lang="en-US">
+  <title>Restore encrypted CI/CD pipelines</title>
+  <shortdesc>Follow these steps to restore the encrypted CI/CD pipelines component in your environment.</shortdesc>
+  <taskbody>
+    <steps>
+      <step><cmd>Navigate to the configuration panel and select the target environment.</cmd></step>
+      <step><cmd>Verify the operation completed successfully by checking the status indicator.</cmd></step>
+      <step><cmd>Click <uicontrol>Add</uicontrol> to open the new resource dialog.</cmd></step>
+    </steps>
+  </taskbody>
+</task>

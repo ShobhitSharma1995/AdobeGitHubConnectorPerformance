@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-ggm3512f-004956" xml:lang="en-US">
+  <title>Restore event-driven cache invalidation</title>
+  <shortdesc>Follow these steps to restore the event-driven cache invalidation component in your environment.</shortdesc>
+  <taskbody>
+    <steps>
+      <step><cmd>Save the configuration file and restart the service to apply updates.</cmd></step>
+      <step><cmd>Click <uicontrol>Add</uicontrol> to open the new resource dialog.</cmd></step>
+      <step><cmd>Check the audit log to confirm the action was recorded correctly.</cmd></step>
+    </steps>
+  </taskbody>
+</task>

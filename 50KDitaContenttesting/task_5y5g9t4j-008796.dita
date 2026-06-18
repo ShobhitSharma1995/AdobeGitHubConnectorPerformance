@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-5y5g9t4j-008796" xml:lang="en-US">
+  <title>Audit stateless disaster recovery</title>
+  <shortdesc>Follow these steps to audit the stateless disaster recovery component in your environment.</shortdesc>
+  <taskbody>
+  <prereq>Ensure you have administrator access and that the disaster recovery service is running before proceeding.</prereq>
+    <steps>
+      <step><cmd>Run a connectivity test to confirm the endpoint is reachable.</cmd></step>
+      <step><cmd>Review the summary and click <uicontrol>Apply</uicontrol> to save changes.</cmd></step>
+      <step><cmd>Save the configuration file and restart the service to apply updates.</cmd></step>
+      <step><cmd>Enter the required parameters in the fields provided.</cmd></step>
+      <step><cmd>Notify the team via the operations channel that the change is live.</cmd></step>
+    </steps>
+  <result>The stateless disaster recovery is now configured. Verify the status in the monitoring dashboard.</result>
+  </taskbody>
+</task>

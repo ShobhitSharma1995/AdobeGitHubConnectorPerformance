@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-x5tq496p-040083" xml:lang="en-US">
+  <title>Observability deploy reference</title>
+  <shortdesc>This concept topic explains the principles behind idempotent observability and how to deploy it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Data integrity is maintained through write-ahead logging and periodic checkpoints. Recovery procedures must be tested regularly to ensure the RTO and RPO targets are met.</p>
+    <p>Secrets are stored in an encrypted vault and injected at runtime via environment variables. Never embed credentials directly in configuration files or container images.</p>
+    <p>Partitioning strategy directly impacts query performance at scale. Choose partition keys that distribute load evenly and avoid hot spots in the storage layer.</p>
+    <section id="considerations-x5tq496p-040083">
+      <title>Key Considerations</title>
+      <p>When planning idempotent observability deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the deploy pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any deploy operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

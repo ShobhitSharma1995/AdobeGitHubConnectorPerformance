@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-zx9p6wnb-046456" xml:lang="en-US">
+  <title>Stateless CI/CD pipelines migrate guide</title>
+  <shortdesc>This concept topic explains the principles behind stateless CI/CD pipelines and how to migrate it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Authentication tokens are short-lived and must be refreshed before expiry. Implement a background refresh mechanism to avoid disruption during peak traffic windows.</p>
+  </conbody>
+</concept>

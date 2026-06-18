@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-z02bbtm8-013235" xml:lang="en-US">
+  <title>How to secure encrypted cloud infrastructure</title>
+  <shortdesc>This concept topic explains the principles behind encrypted cloud infrastructure and how to secure it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Authentication tokens are short-lived and must be refreshed before expiry. Implement a background refresh mechanism to avoid disruption during peak traffic windows.</p>
+  </conbody>
+</concept>

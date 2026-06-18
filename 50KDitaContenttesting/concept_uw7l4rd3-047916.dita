@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-uw7l4rd3-047916" xml:lang="en-US">
+  <title>Real-time event streaming secure guide</title>
+  <shortdesc>This concept topic explains the principles behind real-time event streaming and how to secure it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Secrets are stored in an encrypted vault and injected at runtime via environment variables. Never embed credentials directly in configuration files or container images.</p>
+  </conbody>
+</concept>

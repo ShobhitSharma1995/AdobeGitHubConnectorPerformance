@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="ref-kcdqi025-029588" xml:lang="en-US">
+  <title>Distributed schema evolution — manage parameters</title>
+  <shortdesc>Reference for the configuration parameters used when you manage a distributed schema evolution deployment.</shortdesc>
+  <refbody>
+    <table>
+      <tgroup cols="3">
+        <colspec colname="param"/>
+        <colspec colname="default"/>
+        <colspec colname="desc"/>
+        <thead>
+          <row>
+            <entry>Parameter</entry>
+            <entry>Default</entry>
+            <entry>Description</entry>
+          </row>
+        </thead>
+        <tbody>
+        <row>
+          <entry>Log Level</entry>
+          <entry>INFO</entry>
+          <entry>Verbosity of the service log output.</entry>
+        </row>
+        <row>
+          <entry>Heap Size</entry>
+          <entry>2048m</entry>
+          <entry>JVM heap allocation for the service process.</entry>
+        </row>
+        <row>
+          <entry>Batch Size</entry>
+          <entry>500</entry>
+          <entry>Number of records processed per transaction.</entry>
+        </row>
+        </tbody>
+      </tgroup>
+    </table>
+  </refbody>
+</reference>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-3e63fol9-036314" xml:lang="en-US">
+  <title>Validate fault-tolerant event streaming</title>
+  <shortdesc>Follow these steps to validate the fault-tolerant event streaming component in your environment.</shortdesc>
+  <taskbody>
+    <steps>
+      <step><cmd>Check the audit log to confirm the action was recorded correctly.</cmd></step>
+      <step><cmd>Log in to the administration console using your credentials.</cmd></step>
+      <step><cmd>Click <uicontrol>Add</uicontrol> to open the new resource dialog.</cmd></step>
+    </steps>
+  </taskbody>
+</task>

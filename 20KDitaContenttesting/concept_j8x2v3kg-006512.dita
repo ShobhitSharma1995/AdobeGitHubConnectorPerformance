@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-j8x2v3kg-006512" xml:lang="en-US">
+  <title>Disaster recovery provision reference</title>
+  <shortdesc>This concept topic explains the principles behind stateless disaster recovery and how to provision it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Rate limiting is applied at the gateway level to protect downstream services from traffic spikes. Configure burst allowances carefully to avoid false throttling of legitimate clients.</p>
+    <p>Partitioning strategy directly impacts query performance at scale. Choose partition keys that distribute load evenly and avoid hot spots in the storage layer.</p>
+    <p>This component provides a robust mechanism for handling large-scale data operations across distributed environments. It ensures consistency and reliability through well-defined transactional boundaries and retry semantics.</p>
+    <section id="considerations-j8x2v3kg-006512">
+      <title>Key Considerations</title>
+      <p>When planning stateless disaster recovery deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the provision pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any provision operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

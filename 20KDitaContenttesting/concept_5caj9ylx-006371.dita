@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-5caj9ylx-006371" xml:lang="en-US">
+  <title>Overview of stateless message queuing provision patterns</title>
+  <shortdesc>This concept topic explains the principles behind stateless message queuing and how to provision it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Schema changes follow a backward-compatible evolution policy. Additive changes are deployed independently; breaking changes require coordinated versioning across all consumers.</p>
+    <p>The configuration requires careful attention to resource limits and timeout values. Incorrect settings may lead to degraded throughput or connection pool exhaustion under sustained load conditions.</p>
+    <p>Data integrity is maintained through write-ahead logging and periodic checkpoints. Recovery procedures must be tested regularly to ensure the RTO and RPO targets are met.</p>
+    <section id="considerations-5caj9ylx-006371">
+      <title>Key Considerations</title>
+      <p>When planning stateless message queuing deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the provision pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any provision operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

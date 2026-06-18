@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-q81u0646-036762" xml:lang="en-US">
+  <title>Cache invalidation restore reference</title>
+  <shortdesc>This concept topic explains the principles behind fault-tolerant cache invalidation and how to restore it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Partitioning strategy directly impacts query performance at scale. Choose partition keys that distribute load evenly and avoid hot spots in the storage layer.</p>
+  </conbody>
+</concept>

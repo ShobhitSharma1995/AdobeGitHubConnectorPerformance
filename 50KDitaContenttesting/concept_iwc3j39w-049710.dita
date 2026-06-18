@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-iwc3j39w-049710" xml:lang="en-US">
+  <title>How to integrate stateless event streaming</title>
+  <shortdesc>This concept topic explains the principles behind stateless event streaming and how to integrate it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Partitioning strategy directly impacts query performance at scale. Choose partition keys that distribute load evenly and avoid hot spots in the storage layer.</p>
+    <p>The configuration requires careful attention to resource limits and timeout values. Incorrect settings may lead to degraded throughput or connection pool exhaustion under sustained load conditions.</p>
+    <section id="considerations-iwc3j39w-049710">
+      <title>Key Considerations</title>
+      <p>When planning stateless event streaming deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the integrate pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any integrate operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

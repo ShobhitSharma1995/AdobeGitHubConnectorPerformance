@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="ref-z7s47rsf-024605" xml:lang="en-US">
+  <title>Scalable schema evolution — audit parameters</title>
+  <shortdesc>Reference for the configuration parameters used when you audit a scalable schema evolution deployment.</shortdesc>
+  <refbody>
+    <table>
+      <tgroup cols="3">
+        <colspec colname="param"/>
+        <colspec colname="default"/>
+        <colspec colname="desc"/>
+        <thead>
+          <row>
+            <entry>Parameter</entry>
+            <entry>Default</entry>
+            <entry>Description</entry>
+          </row>
+        </thead>
+        <tbody>
+        <row>
+          <entry>Idle Timeout</entry>
+          <entry>600s</entry>
+          <entry>Duration before an idle connection is released.</entry>
+        </row>
+        <row>
+          <entry>Connection Timeout</entry>
+          <entry>30s</entry>
+          <entry>Maximum wait time before a connection attempt fails.</entry>
+        </row>
+        <row>
+          <entry>Sync Interval</entry>
+          <entry>60s</entry>
+          <entry>Frequency of background synchronization jobs.</entry>
+        </row>
+        </tbody>
+      </tgroup>
+    </table>
+  </refbody>
+</reference>

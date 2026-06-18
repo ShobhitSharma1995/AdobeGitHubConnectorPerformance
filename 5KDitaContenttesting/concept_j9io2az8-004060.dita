@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-j9io2az8-004060" xml:lang="en-US">
+  <title>High-availability rate limiting configure guide</title>
+  <shortdesc>This concept topic explains the principles behind high-availability rate limiting and how to configure it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Secrets are stored in an encrypted vault and injected at runtime via environment variables. Never embed credentials directly in configuration files or container images.</p>
+  </conbody>
+</concept>

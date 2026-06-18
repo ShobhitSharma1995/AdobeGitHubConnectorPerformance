@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-uzb1od78-009588" xml:lang="en-US">
+  <title>How to scale event-driven rate limiting</title>
+  <shortdesc>This concept topic explains the principles behind event-driven rate limiting and how to scale it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Schema changes follow a backward-compatible evolution policy. Additive changes are deployed independently; breaking changes require coordinated versioning across all consumers.</p>
+    <p>Authentication tokens are short-lived and must be refreshed before expiry. Implement a background refresh mechanism to avoid disruption during peak traffic windows.</p>
+    <p>Health checks are registered at startup and polled every thirty seconds. A failing health check triggers automatic removal from the load balancer pool and alerts the on-call engineer.</p>
+    <p>This component provides a robust mechanism for handling large-scale data operations across distributed environments. It ensures consistency and reliability through well-defined transactional boundaries and retry semantics.</p>
+    <section id="considerations-uzb1od78-009588">
+      <title>Key Considerations</title>
+      <p>When planning event-driven rate limiting deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the scale pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any scale operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

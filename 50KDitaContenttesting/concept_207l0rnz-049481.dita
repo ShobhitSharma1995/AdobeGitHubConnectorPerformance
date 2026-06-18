@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-207l0rnz-049481" xml:lang="en-US">
+  <title>High-availability CI/CD pipelines migrate guide</title>
+  <shortdesc>This concept topic explains the principles behind high-availability CI/CD pipelines and how to migrate it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>The configuration requires careful attention to resource limits and timeout values. Incorrect settings may lead to degraded throughput or connection pool exhaustion under sustained load conditions.</p>
+  </conbody>
+</concept>

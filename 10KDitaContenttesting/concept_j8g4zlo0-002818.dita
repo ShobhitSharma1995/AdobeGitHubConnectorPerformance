@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-j8g4zlo0-002818" xml:lang="en-US">
+  <title>Containerized database indexing automate guide</title>
+  <shortdesc>This concept topic explains the principles behind containerized database indexing and how to automate it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Data integrity is maintained through write-ahead logging and periodic checkpoints. Recovery procedures must be tested regularly to ensure the RTO and RPO targets are met.</p>
+  </conbody>
+</concept>

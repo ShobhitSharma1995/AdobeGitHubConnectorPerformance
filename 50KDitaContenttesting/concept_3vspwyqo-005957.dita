@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-3vspwyqo-005957" xml:lang="en-US">
+  <title>Network security analyze reference</title>
+  <shortdesc>This concept topic explains the principles behind scalable network security and how to analyze it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Partitioning strategy directly impacts query performance at scale. Choose partition keys that distribute load evenly and avoid hot spots in the storage layer.</p>
+  </conbody>
+</concept>

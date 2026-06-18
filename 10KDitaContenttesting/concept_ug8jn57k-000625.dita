@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-ug8jn57k-000625" xml:lang="en-US">
+  <title>How to deploy resilient user authentication</title>
+  <shortdesc>This concept topic explains the principles behind resilient user authentication and how to deploy it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Authentication tokens are short-lived and must be refreshed before expiry. Implement a background refresh mechanism to avoid disruption during peak traffic windows.</p>
+    <p>Secrets are stored in an encrypted vault and injected at runtime via environment variables. Never embed credentials directly in configuration files or container images.</p>
+    <section id="considerations-ug8jn57k-000625">
+      <title>Key Considerations</title>
+      <p>When planning resilient user authentication deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the deploy pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any deploy operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

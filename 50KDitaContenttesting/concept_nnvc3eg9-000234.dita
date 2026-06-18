@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-nnvc3eg9-000234" xml:lang="en-US">
+  <title>Idempotent observability secure guide</title>
+  <shortdesc>This concept topic explains the principles behind idempotent observability and how to secure it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Data integrity is maintained through write-ahead logging and periodic checkpoints. Recovery procedures must be tested regularly to ensure the RTO and RPO targets are met.</p>
+    <p>Secrets are stored in an encrypted vault and injected at runtime via environment variables. Never embed credentials directly in configuration files or container images.</p>
+    <section id="considerations-nnvc3eg9-000234">
+      <title>Key Considerations</title>
+      <p>When planning idempotent observability deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the secure pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any secure operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-feiucih9-027211" xml:lang="en-US">
+  <title>Manage asynchronous content management</title>
+  <shortdesc>Follow these steps to manage the asynchronous content management component in your environment.</shortdesc>
+  <taskbody>
+    <steps>
+      <step><cmd>Notify the team via the operations channel that the change is live.</cmd></step>
+      <step><cmd>Click <uicontrol>Add</uicontrol> to open the new resource dialog.</cmd></step>
+      <step><cmd>Navigate to the configuration panel and select the target environment.</cmd></step>
+    </steps>
+  </taskbody>
+</task>

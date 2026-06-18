@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="ref-s3hpmo46-008123" xml:lang="en-US">
+  <title>High-availability CI/CD pipelines — integrate parameters</title>
+  <shortdesc>Reference for the configuration parameters used when you integrate a high-availability CI/CD pipelines deployment.</shortdesc>
+  <refbody>
+    <table>
+      <tgroup cols="3">
+        <colspec colname="param"/>
+        <colspec colname="default"/>
+        <colspec colname="desc"/>
+        <thead>
+          <row>
+            <entry>Parameter</entry>
+            <entry>Default</entry>
+            <entry>Description</entry>
+          </row>
+        </thead>
+        <tbody>
+        <row>
+          <entry>Connection Timeout</entry>
+          <entry>30s</entry>
+          <entry>Maximum wait time before a connection attempt fails.</entry>
+        </row>
+        <row>
+          <entry>Sync Interval</entry>
+          <entry>60s</entry>
+          <entry>Frequency of background synchronization jobs.</entry>
+        </row>
+        <row>
+          <entry>Retry Limit</entry>
+          <entry>3</entry>
+          <entry>Number of retry attempts before the operation is aborted.</entry>
+        </row>
+        </tbody>
+      </tgroup>
+    </table>
+  </refbody>
+</reference>

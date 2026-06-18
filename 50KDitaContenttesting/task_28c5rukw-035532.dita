@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-28c5rukw-035532" xml:lang="en-US">
+  <title>Troubleshoot high-availability network security</title>
+  <shortdesc>Follow these steps to troubleshoot the high-availability network security component in your environment.</shortdesc>
+  <taskbody>
+    <steps>
+      <step><cmd>Enter the required parameters in the fields provided.</cmd></step>
+      <step><cmd>Review the summary and click <uicontrol>Apply</uicontrol> to save changes.</cmd></step>
+      <step><cmd>Log in to the administration console using your credentials.</cmd></step>
+    </steps>
+  </taskbody>
+</task>

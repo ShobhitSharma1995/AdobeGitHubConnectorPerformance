@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-fms2vgrl-000742" xml:lang="en-US">
+  <title>Automate fault-tolerant schema evolution systems</title>
+  <shortdesc>This concept topic explains the principles behind fault-tolerant schema evolution and how to automate it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Secrets are stored in an encrypted vault and injected at runtime via environment variables. Never embed credentials directly in configuration files or container images.</p>
+  </conbody>
+</concept>

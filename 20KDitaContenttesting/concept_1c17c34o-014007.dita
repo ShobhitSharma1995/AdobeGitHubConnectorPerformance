@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-1c17c34o-014007" xml:lang="en-US">
+  <title>High-availability user authentication restore guide</title>
+  <shortdesc>This concept topic explains the principles behind high-availability user authentication and how to restore it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Secrets are stored in an encrypted vault and injected at runtime via environment variables. Never embed credentials directly in configuration files or container images.</p>
+    <p>The configuration requires careful attention to resource limits and timeout values. Incorrect settings may lead to degraded throughput or connection pool exhaustion under sustained load conditions.</p>
+    <p>Data integrity is maintained through write-ahead logging and periodic checkpoints. Recovery procedures must be tested regularly to ensure the RTO and RPO targets are met.</p>
+    <section id="considerations-1c17c34o-014007">
+      <title>Key Considerations</title>
+      <p>When planning high-availability user authentication deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the restore pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any restore operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-v3t0kg6u-000912" xml:lang="en-US">
+  <title>Migrate federated content management</title>
+  <shortdesc>Follow these steps to migrate the federated content management component in your environment.</shortdesc>
+  <taskbody>
+    <steps>
+      <step><cmd>Log in to the administration console using your credentials.</cmd></step>
+      <step><cmd>Verify the operation completed successfully by checking the status indicator.</cmd></step>
+      <step><cmd>Navigate to the configuration panel and select the target environment.</cmd></step>
+    </steps>
+  </taskbody>
+</task>

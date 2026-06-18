@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-0j82iw5p-010743" xml:lang="en-US">
+  <title>Manage clustered network security</title>
+  <shortdesc>Follow these steps to manage the clustered network security component in your environment.</shortdesc>
+  <taskbody>
+    <steps>
+      <step><cmd>Run a connectivity test to confirm the endpoint is reachable.</cmd></step>
+      <step><cmd>Log in to the administration console using your credentials.</cmd></step>
+      <step><cmd>Verify the operation completed successfully by checking the status indicator.</cmd></step>
+    </steps>
+  </taskbody>
+</task>

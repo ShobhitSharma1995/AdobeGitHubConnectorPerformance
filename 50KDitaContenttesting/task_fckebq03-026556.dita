@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-fckebq03-026556" xml:lang="en-US">
+  <title>Monitor containerized service mesh</title>
+  <shortdesc>Follow these steps to monitor the containerized service mesh component in your environment.</shortdesc>
+  <taskbody>
+    <steps>
+      <step><cmd>Run a connectivity test to confirm the endpoint is reachable.</cmd></step>
+      <step><cmd>Log in to the administration console using your credentials.</cmd></step>
+      <step><cmd>Review the summary and click <uicontrol>Apply</uicontrol> to save changes.</cmd></step>
+    </steps>
+  </taskbody>
+</task>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-1azfyxxa-018285" xml:lang="en-US">
+  <title>Deploy fault-tolerant message queuing systems</title>
+  <shortdesc>This concept topic explains the principles behind fault-tolerant message queuing and how to deploy it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Secrets are stored in an encrypted vault and injected at runtime via environment variables. Never embed credentials directly in configuration files or container images.</p>
+  </conbody>
+</concept>

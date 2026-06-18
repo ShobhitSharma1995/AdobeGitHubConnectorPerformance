@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-wio0542b-019882" xml:lang="en-US">
+  <title>Configure federated user authentication</title>
+  <shortdesc>Follow these steps to configure the federated user authentication component in your environment.</shortdesc>
+  <taskbody>
+    <steps>
+      <step><cmd>Log in to the administration console using your credentials.</cmd></step>
+      <step><cmd>Run a connectivity test to confirm the endpoint is reachable.</cmd></step>
+      <step><cmd>Click <uicontrol>Add</uicontrol> to open the new resource dialog.</cmd></step>
+    </steps>
+  </taskbody>
+</task>

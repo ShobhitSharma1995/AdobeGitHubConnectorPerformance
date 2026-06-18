@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-xshjqhgc-044178" xml:lang="en-US">
+  <title>Provision clustered CI/CD pipelines</title>
+  <shortdesc>Follow these steps to provision the clustered CI/CD pipelines component in your environment.</shortdesc>
+  <taskbody>
+  <prereq>Ensure you have administrator access and that the CI/CD pipelines service is running before proceeding.</prereq>
+    <steps>
+      <step><cmd>Enter the required parameters in the fields provided.</cmd></step>
+      <step><cmd>Click <uicontrol>Add</uicontrol> to open the new resource dialog.</cmd></step>
+      <step><cmd>Review the summary and click <uicontrol>Apply</uicontrol> to save changes.</cmd></step>
+      <step><cmd>Check the audit log to confirm the action was recorded correctly.</cmd></step>
+      <step><cmd>Save the configuration file and restart the service to apply updates.</cmd></step>
+    </steps>
+  <result>The clustered CI/CD pipelines is now configured. Verify the status in the monitoring dashboard.</result>
+  </taskbody>
+</task>

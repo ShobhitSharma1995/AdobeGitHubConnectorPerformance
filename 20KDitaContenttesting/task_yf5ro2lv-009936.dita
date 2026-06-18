@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-yf5ro2lv-009936" xml:lang="en-US">
+  <title>Provision resilient performance tuning</title>
+  <shortdesc>Follow these steps to provision the resilient performance tuning component in your environment.</shortdesc>
+  <taskbody>
+    <steps>
+      <step><cmd>Check the audit log to confirm the action was recorded correctly.</cmd></step>
+      <step><cmd>Save the configuration file and restart the service to apply updates.</cmd></step>
+      <step><cmd>Verify the operation completed successfully by checking the status indicator.</cmd></step>
+    </steps>
+  </taskbody>
+</task>

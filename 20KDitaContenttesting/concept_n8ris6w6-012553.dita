@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-n8ris6w6-012553" xml:lang="en-US">
+  <title>Configure asynchronous database indexing systems</title>
+  <shortdesc>This concept topic explains the principles behind asynchronous database indexing and how to configure it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Partitioning strategy directly impacts query performance at scale. Choose partition keys that distribute load evenly and avoid hot spots in the storage layer.</p>
+    <p>Secrets are stored in an encrypted vault and injected at runtime via environment variables. Never embed credentials directly in configuration files or container images.</p>
+    <section id="considerations-n8ris6w6-012553">
+      <title>Key Considerations</title>
+      <p>When planning asynchronous database indexing deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the configure pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any configure operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

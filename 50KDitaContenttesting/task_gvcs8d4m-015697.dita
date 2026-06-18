@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-gvcs8d4m-015697" xml:lang="en-US">
+  <title>Monitor idempotent data migration</title>
+  <shortdesc>Follow these steps to monitor the idempotent data migration component in your environment.</shortdesc>
+  <taskbody>
+    <steps>
+      <step><cmd>Save the configuration file and restart the service to apply updates.</cmd></step>
+      <step><cmd>Navigate to the configuration panel and select the target environment.</cmd></step>
+      <step><cmd>Run a connectivity test to confirm the endpoint is reachable.</cmd></step>
+    </steps>
+  </taskbody>
+</task>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-tdja6moc-012936" xml:lang="en-US">
+  <title>Manage scalable cloud infrastructure</title>
+  <shortdesc>Follow these steps to manage the scalable cloud infrastructure component in your environment.</shortdesc>
+  <taskbody>
+    <steps>
+      <step><cmd>Log in to the administration console using your credentials.</cmd></step>
+      <step><cmd>Enter the required parameters in the fields provided.</cmd></step>
+      <step><cmd>Check the audit log to confirm the action was recorded correctly.</cmd></step>
+    </steps>
+  </taskbody>
+</task>

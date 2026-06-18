@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="ref-9agwpoxm-029347" xml:lang="en-US">
+  <title>Clustered CI/CD pipelines — deploy parameters</title>
+  <shortdesc>Reference for the configuration parameters used when you deploy a clustered CI/CD pipelines deployment.</shortdesc>
+  <refbody>
+    <table>
+      <tgroup cols="3">
+        <colspec colname="param"/>
+        <colspec colname="default"/>
+        <colspec colname="desc"/>
+        <thead>
+          <row>
+            <entry>Parameter</entry>
+            <entry>Default</entry>
+            <entry>Description</entry>
+          </row>
+        </thead>
+        <tbody>
+        <row>
+          <entry>Max Pool Size</entry>
+          <entry>50</entry>
+          <entry>Upper bound on concurrent database connections.</entry>
+        </row>
+        <row>
+          <entry>Connection Timeout</entry>
+          <entry>30s</entry>
+          <entry>Maximum wait time before a connection attempt fails.</entry>
+        </row>
+        <row>
+          <entry>Log Level</entry>
+          <entry>INFO</entry>
+          <entry>Verbosity of the service log output.</entry>
+        </row>
+        </tbody>
+      </tgroup>
+    </table>
+  </refbody>
+</reference>

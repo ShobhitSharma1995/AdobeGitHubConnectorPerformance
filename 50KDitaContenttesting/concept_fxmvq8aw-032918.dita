@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-fxmvq8aw-032918" xml:lang="en-US">
+  <title>Ci/cd pipelines provision reference</title>
+  <shortdesc>This concept topic explains the principles behind encrypted CI/CD pipelines and how to provision it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Secrets are stored in an encrypted vault and injected at runtime via environment variables. Never embed credentials directly in configuration files or container images.</p>
+  </conbody>
+</concept>

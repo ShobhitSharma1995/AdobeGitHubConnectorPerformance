@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-d9y54zo1-006969" xml:lang="en-US">
+  <title>How to migrate real-time service mesh</title>
+  <shortdesc>This concept topic explains the principles behind real-time service mesh and how to migrate it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Schema changes follow a backward-compatible evolution policy. Additive changes are deployed independently; breaking changes require coordinated versioning across all consumers.</p>
+  </conbody>
+</concept>

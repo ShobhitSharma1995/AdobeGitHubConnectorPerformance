@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-1f5swkly-024885" xml:lang="en-US">
+  <title>Api integration migrate reference</title>
+  <shortdesc>This concept topic explains the principles behind scalable API integration and how to migrate it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Data integrity is maintained through write-ahead logging and periodic checkpoints. Recovery procedures must be tested regularly to ensure the RTO and RPO targets are met.</p>
+    <p>Secrets are stored in an encrypted vault and injected at runtime via environment variables. Never embed credentials directly in configuration files or container images.</p>
+    <p>Health checks are registered at startup and polled every thirty seconds. A failing health check triggers automatic removal from the load balancer pool and alerts the on-call engineer.</p>
+    <section id="considerations-1f5swkly-024885">
+      <title>Key Considerations</title>
+      <p>When planning scalable API integration deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the migrate pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any migrate operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-t007s7ih-009481" xml:lang="en-US">
+  <title>Overview of distributed rate limiting audit patterns</title>
+  <shortdesc>This concept topic explains the principles behind distributed rate limiting and how to audit it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Data integrity is maintained through write-ahead logging and periodic checkpoints. Recovery procedures must be tested regularly to ensure the RTO and RPO targets are met.</p>
+    <p>Monitoring should be enabled at the service boundary to capture latency percentiles, error rates, and throughput metrics. These signals are essential for capacity planning and incident response.</p>
+    <section id="considerations-t007s7ih-009481">
+      <title>Key Considerations</title>
+      <p>When planning distributed rate limiting deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the audit pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any audit operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

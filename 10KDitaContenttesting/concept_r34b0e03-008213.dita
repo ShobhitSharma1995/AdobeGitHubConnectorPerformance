@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-r34b0e03-008213" xml:lang="en-US">
+  <title>Overview of fault-tolerant event streaming manage patterns</title>
+  <shortdesc>This concept topic explains the principles behind fault-tolerant event streaming and how to manage it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Authentication tokens are short-lived and must be refreshed before expiry. Implement a background refresh mechanism to avoid disruption during peak traffic windows.</p>
+  </conbody>
+</concept>

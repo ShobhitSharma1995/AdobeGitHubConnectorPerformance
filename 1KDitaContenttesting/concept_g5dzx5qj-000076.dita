@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-g5dzx5qj-000076" xml:lang="en-US">
+  <title>Fault-tolerant API integration scale guide</title>
+  <shortdesc>This concept topic explains the principles behind fault-tolerant API integration and how to scale it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>This component provides a robust mechanism for handling large-scale data operations across distributed environments. It ensures consistency and reliability through well-defined transactional boundaries and retry semantics.</p>
+  </conbody>
+</concept>

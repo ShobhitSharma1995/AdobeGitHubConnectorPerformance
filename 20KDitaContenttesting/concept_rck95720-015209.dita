@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-rck95720-015209" xml:lang="en-US">
+  <title>How to audit high-availability event streaming</title>
+  <shortdesc>This concept topic explains the principles behind high-availability event streaming and how to audit it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Monitoring should be enabled at the service boundary to capture latency percentiles, error rates, and throughput metrics. These signals are essential for capacity planning and incident response.</p>
+  </conbody>
+</concept>

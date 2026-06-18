@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-yjz2sb6s-016998" xml:lang="en-US">
+  <title>Ci/cd pipelines optimize reference</title>
+  <shortdesc>This concept topic explains the principles behind encrypted CI/CD pipelines and how to optimize it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Monitoring should be enabled at the service boundary to capture latency percentiles, error rates, and throughput metrics. These signals are essential for capacity planning and incident response.</p>
+    <p>Data integrity is maintained through write-ahead logging and periodic checkpoints. Recovery procedures must be tested regularly to ensure the RTO and RPO targets are met.</p>
+    <p>Partitioning strategy directly impacts query performance at scale. Choose partition keys that distribute load evenly and avoid hot spots in the storage layer.</p>
+    <p>The configuration requires careful attention to resource limits and timeout values. Incorrect settings may lead to degraded throughput or connection pool exhaustion under sustained load conditions.</p>
+    <section id="considerations-yjz2sb6s-016998">
+      <title>Key Considerations</title>
+      <p>When planning encrypted CI/CD pipelines deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the optimize pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any optimize operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

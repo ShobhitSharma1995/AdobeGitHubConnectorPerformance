@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-1ou00w67-004352" xml:lang="en-US">
+  <title>Deploy event-driven API integration systems</title>
+  <shortdesc>This concept topic explains the principles behind event-driven API integration and how to deploy it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Authentication tokens are short-lived and must be refreshed before expiry. Implement a background refresh mechanism to avoid disruption during peak traffic windows.</p>
+    <p>Schema changes follow a backward-compatible evolution policy. Additive changes are deployed independently; breaking changes require coordinated versioning across all consumers.</p>
+    <section id="considerations-1ou00w67-004352">
+      <title>Key Considerations</title>
+      <p>When planning event-driven API integration deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the deploy pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any deploy operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-m2z42txt-000407" xml:lang="en-US">
+  <title>Overview of encrypted schema evolution migrate patterns</title>
+  <shortdesc>This concept topic explains the principles behind encrypted schema evolution and how to migrate it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Authentication tokens are short-lived and must be refreshed before expiry. Implement a background refresh mechanism to avoid disruption during peak traffic windows.</p>
+    <p>Secrets are stored in an encrypted vault and injected at runtime via environment variables. Never embed credentials directly in configuration files or container images.</p>
+    <p>Rate limiting is applied at the gateway level to protect downstream services from traffic spikes. Configure burst allowances carefully to avoid false throttling of legitimate clients.</p>
+    <section id="considerations-m2z42txt-000407">
+      <title>Key Considerations</title>
+      <p>When planning encrypted schema evolution deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the migrate pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any migrate operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

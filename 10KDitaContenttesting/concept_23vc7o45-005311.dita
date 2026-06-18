@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-23vc7o45-005311" xml:lang="en-US">
+  <title>Overview of high-availability database indexing upgrade patterns</title>
+  <shortdesc>This concept topic explains the principles behind high-availability database indexing and how to upgrade it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Rate limiting is applied at the gateway level to protect downstream services from traffic spikes. Configure burst allowances carefully to avoid false throttling of legitimate clients.</p>
+    <p>Secrets are stored in an encrypted vault and injected at runtime via environment variables. Never embed credentials directly in configuration files or container images.</p>
+    <p>Data integrity is maintained through write-ahead logging and periodic checkpoints. Recovery procedures must be tested regularly to ensure the RTO and RPO targets are met.</p>
+    <p>Authentication tokens are short-lived and must be refreshed before expiry. Implement a background refresh mechanism to avoid disruption during peak traffic windows.</p>
+    <section id="considerations-23vc7o45-005311">
+      <title>Key Considerations</title>
+      <p>When planning high-availability database indexing deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the upgrade pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any upgrade operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-iebc8afd-003564" xml:lang="en-US">
+  <title>Performance tuning scale reference</title>
+  <shortdesc>This concept topic explains the principles behind containerized performance tuning and how to scale it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Health checks are registered at startup and polled every thirty seconds. A failing health check triggers automatic removal from the load balancer pool and alerts the on-call engineer.</p>
+  </conbody>
+</concept>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-p823moaw-031375" xml:lang="en-US">
+  <title>Overview of high-availability CI/CD pipelines validate patterns</title>
+  <shortdesc>This concept topic explains the principles behind high-availability CI/CD pipelines and how to validate it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Data integrity is maintained through write-ahead logging and periodic checkpoints. Recovery procedures must be tested regularly to ensure the RTO and RPO targets are met.</p>
+    <p>Schema changes follow a backward-compatible evolution policy. Additive changes are deployed independently; breaking changes require coordinated versioning across all consumers.</p>
+    <p>The configuration requires careful attention to resource limits and timeout values. Incorrect settings may lead to degraded throughput or connection pool exhaustion under sustained load conditions.</p>
+    <section id="considerations-p823moaw-031375">
+      <title>Key Considerations</title>
+      <p>When planning high-availability CI/CD pipelines deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the validate pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any validate operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

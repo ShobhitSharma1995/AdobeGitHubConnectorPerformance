@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="ref-vosdow47-013720" xml:lang="en-US">
+  <title>Encrypted event streaming — validate parameters</title>
+  <shortdesc>Reference for the configuration parameters used when you validate a encrypted event streaming deployment.</shortdesc>
+  <refbody>
+    <table>
+      <tgroup cols="3">
+        <colspec colname="param"/>
+        <colspec colname="default"/>
+        <colspec colname="desc"/>
+        <thead>
+          <row>
+            <entry>Parameter</entry>
+            <entry>Default</entry>
+            <entry>Description</entry>
+          </row>
+        </thead>
+        <tbody>
+        <row>
+          <entry>Batch Size</entry>
+          <entry>500</entry>
+          <entry>Number of records processed per transaction.</entry>
+        </row>
+        <row>
+          <entry>Heap Size</entry>
+          <entry>2048m</entry>
+          <entry>JVM heap allocation for the service process.</entry>
+        </row>
+        <row>
+          <entry>Retry Limit</entry>
+          <entry>3</entry>
+          <entry>Number of retry attempts before the operation is aborted.</entry>
+        </row>
+        </tbody>
+      </tgroup>
+    </table>
+  </refbody>
+</reference>

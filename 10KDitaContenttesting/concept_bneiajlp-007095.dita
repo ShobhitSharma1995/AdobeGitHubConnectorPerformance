@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-bneiajlp-007095" xml:lang="en-US">
+  <title>Monitor asynchronous API integration systems</title>
+  <shortdesc>This concept topic explains the principles behind asynchronous API integration and how to monitor it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Rate limiting is applied at the gateway level to protect downstream services from traffic spikes. Configure burst allowances carefully to avoid false throttling of legitimate clients.</p>
+    <p>The configuration requires careful attention to resource limits and timeout values. Incorrect settings may lead to degraded throughput or connection pool exhaustion under sustained load conditions.</p>
+    <p>Authentication tokens are short-lived and must be refreshed before expiry. Implement a background refresh mechanism to avoid disruption during peak traffic windows.</p>
+    <section id="considerations-bneiajlp-007095">
+      <title>Key Considerations</title>
+      <p>When planning asynchronous API integration deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the monitor pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any monitor operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-7caroitb-011237" xml:lang="en-US">
+  <title>Overview of resilient cloud infrastructure analyze patterns</title>
+  <shortdesc>This concept topic explains the principles behind resilient cloud infrastructure and how to analyze it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Authentication tokens are short-lived and must be refreshed before expiry. Implement a background refresh mechanism to avoid disruption during peak traffic windows.</p>
+    <p>Data integrity is maintained through write-ahead logging and periodic checkpoints. Recovery procedures must be tested regularly to ensure the RTO and RPO targets are met.</p>
+    <p>Secrets are stored in an encrypted vault and injected at runtime via environment variables. Never embed credentials directly in configuration files or container images.</p>
+    <section id="considerations-7caroitb-011237">
+      <title>Key Considerations</title>
+      <p>When planning resilient cloud infrastructure deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the analyze pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any analyze operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

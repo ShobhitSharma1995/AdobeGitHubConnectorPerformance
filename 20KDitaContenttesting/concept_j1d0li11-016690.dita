@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-j1d0li11-016690" xml:lang="en-US">
+  <title>How to integrate event-driven cloud infrastructure</title>
+  <shortdesc>This concept topic explains the principles behind event-driven cloud infrastructure and how to integrate it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Schema changes follow a backward-compatible evolution policy. Additive changes are deployed independently; breaking changes require coordinated versioning across all consumers.</p>
+  </conbody>
+</concept>

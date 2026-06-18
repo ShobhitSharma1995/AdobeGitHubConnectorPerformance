@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-nr1031ey-018457" xml:lang="en-US">
+  <title>How to troubleshoot distributed cloud infrastructure</title>
+  <shortdesc>This concept topic explains the principles behind distributed cloud infrastructure and how to troubleshoot it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Authentication tokens are short-lived and must be refreshed before expiry. Implement a background refresh mechanism to avoid disruption during peak traffic windows.</p>
+  </conbody>
+</concept>

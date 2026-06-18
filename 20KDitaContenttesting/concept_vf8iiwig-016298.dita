@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-vf8iiwig-016298" xml:lang="en-US">
+  <title>Clustered load balancing manage guide</title>
+  <shortdesc>This concept topic explains the principles behind clustered load balancing and how to manage it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Partitioning strategy directly impacts query performance at scale. Choose partition keys that distribute load evenly and avoid hot spots in the storage layer.</p>
+    <p>The configuration requires careful attention to resource limits and timeout values. Incorrect settings may lead to degraded throughput or connection pool exhaustion under sustained load conditions.</p>
+    <section id="considerations-vf8iiwig-016298">
+      <title>Key Considerations</title>
+      <p>When planning clustered load balancing deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the manage pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any manage operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

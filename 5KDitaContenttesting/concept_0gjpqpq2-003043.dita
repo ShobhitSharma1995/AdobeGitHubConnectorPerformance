@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-0gjpqpq2-003043" xml:lang="en-US">
+  <title>Microservices synchronize reference</title>
+  <shortdesc>This concept topic explains the principles behind clustered microservices and how to synchronize it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Partitioning strategy directly impacts query performance at scale. Choose partition keys that distribute load evenly and avoid hot spots in the storage layer.</p>
+    <p>Schema changes follow a backward-compatible evolution policy. Additive changes are deployed independently; breaking changes require coordinated versioning across all consumers.</p>
+    <section id="considerations-0gjpqpq2-003043">
+      <title>Key Considerations</title>
+      <p>When planning clustered microservices deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the synchronize pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any synchronize operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

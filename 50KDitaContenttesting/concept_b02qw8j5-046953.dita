@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-b02qw8j5-046953" xml:lang="en-US">
+  <title>Overview of high-availability cache invalidation deploy patterns</title>
+  <shortdesc>This concept topic explains the principles behind high-availability cache invalidation and how to deploy it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Monitoring should be enabled at the service boundary to capture latency percentiles, error rates, and throughput metrics. These signals are essential for capacity planning and incident response.</p>
+  </conbody>
+</concept>

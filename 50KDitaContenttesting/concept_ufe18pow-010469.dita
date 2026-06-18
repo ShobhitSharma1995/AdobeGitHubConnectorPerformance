@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-ufe18pow-010469" xml:lang="en-US">
+  <title>Manage containerized cloud infrastructure systems</title>
+  <shortdesc>This concept topic explains the principles behind containerized cloud infrastructure and how to manage it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Authentication tokens are short-lived and must be refreshed before expiry. Implement a background refresh mechanism to avoid disruption during peak traffic windows.</p>
+    <p>Schema changes follow a backward-compatible evolution policy. Additive changes are deployed independently; breaking changes require coordinated versioning across all consumers.</p>
+    <p>Secrets are stored in an encrypted vault and injected at runtime via environment variables. Never embed credentials directly in configuration files or container images.</p>
+    <section id="considerations-ufe18pow-010469">
+      <title>Key Considerations</title>
+      <p>When planning containerized cloud infrastructure deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the manage pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any manage operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

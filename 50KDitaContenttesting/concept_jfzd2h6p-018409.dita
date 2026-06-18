@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-jfzd2h6p-018409" xml:lang="en-US">
+  <title>Service mesh troubleshoot reference</title>
+  <shortdesc>This concept topic explains the principles behind idempotent service mesh and how to troubleshoot it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Authentication tokens are short-lived and must be refreshed before expiry. Implement a background refresh mechanism to avoid disruption during peak traffic windows.</p>
+    <p>The configuration requires careful attention to resource limits and timeout values. Incorrect settings may lead to degraded throughput or connection pool exhaustion under sustained load conditions.</p>
+    <section id="considerations-jfzd2h6p-018409">
+      <title>Key Considerations</title>
+      <p>When planning idempotent service mesh deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the troubleshoot pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any troubleshoot operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task-3y5prnl3-038068" xml:lang="en-US">
+  <title>Deploy idempotent service mesh</title>
+  <shortdesc>Follow these steps to deploy the idempotent service mesh component in your environment.</shortdesc>
+  <taskbody>
+  <prereq>Ensure you have administrator access and that the service mesh service is running before proceeding.</prereq>
+    <steps>
+      <step><cmd>Check the audit log to confirm the action was recorded correctly.</cmd></step>
+      <step><cmd>Save the configuration file and restart the service to apply updates.</cmd></step>
+      <step><cmd>Verify the operation completed successfully by checking the status indicator.</cmd></step>
+      <step><cmd>Run a connectivity test to confirm the endpoint is reachable.</cmd></step>
+      <step><cmd>Click <uicontrol>Add</uicontrol> to open the new resource dialog.</cmd></step>
+      <step><cmd>Review the summary and click <uicontrol>Apply</uicontrol> to save changes.</cmd></step>
+      <step><cmd>Navigate to the configuration panel and select the target environment.</cmd></step>
+    </steps>
+  <result>The idempotent service mesh is now configured. Verify the status in the monitoring dashboard.</result>
+  </taskbody>
+</task>

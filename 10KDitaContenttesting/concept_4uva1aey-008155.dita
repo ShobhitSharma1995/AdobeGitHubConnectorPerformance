@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-4uva1aey-008155" xml:lang="en-US">
+  <title>Overview of federated CI/CD pipelines integrate patterns</title>
+  <shortdesc>This concept topic explains the principles behind federated CI/CD pipelines and how to integrate it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Secrets are stored in an encrypted vault and injected at runtime via environment variables. Never embed credentials directly in configuration files or container images.</p>
+  </conbody>
+</concept>

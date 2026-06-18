@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-odomf5kw-005111" xml:lang="en-US">
+  <title>Fault-tolerant service mesh troubleshoot guide</title>
+  <shortdesc>This concept topic explains the principles behind fault-tolerant service mesh and how to troubleshoot it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Monitoring should be enabled at the service boundary to capture latency percentiles, error rates, and throughput metrics. These signals are essential for capacity planning and incident response.</p>
+    <p>The configuration requires careful attention to resource limits and timeout values. Incorrect settings may lead to degraded throughput or connection pool exhaustion under sustained load conditions.</p>
+    <p>Authentication tokens are short-lived and must be refreshed before expiry. Implement a background refresh mechanism to avoid disruption during peak traffic windows.</p>
+    <section id="considerations-odomf5kw-005111">
+      <title>Key Considerations</title>
+      <p>When planning fault-tolerant service mesh deployments, account for the following:</p>
+      <ul>
+        <li>Ensure the troubleshoot pipeline is idempotent across retries.</li>
+        <li>Validate all inputs at the service boundary before processing.</li>
+        <li>Document rollback procedures before initiating any troubleshoot operation.</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

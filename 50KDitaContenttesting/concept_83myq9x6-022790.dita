@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-83myq9x6-022790" xml:lang="en-US">
+  <title>Overview of high-availability message queuing upgrade patterns</title>
+  <shortdesc>This concept topic explains the principles behind high-availability message queuing and how to upgrade it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Authentication tokens are short-lived and must be refreshed before expiry. Implement a background refresh mechanism to avoid disruption during peak traffic windows.</p>
+  </conbody>
+</concept>

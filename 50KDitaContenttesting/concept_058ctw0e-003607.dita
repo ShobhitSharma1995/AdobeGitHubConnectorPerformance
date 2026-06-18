@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-058ctw0e-003607" xml:lang="en-US">
+  <title>Overview of fault-tolerant message queuing optimize patterns</title>
+  <shortdesc>This concept topic explains the principles behind fault-tolerant message queuing and how to optimize it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Rate limiting is applied at the gateway level to protect downstream services from traffic spikes. Configure burst allowances carefully to avoid false throttling of legitimate clients.</p>
+  </conbody>
+</concept>

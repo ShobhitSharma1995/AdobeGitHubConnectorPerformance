@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-7cf6n76f-001095" xml:lang="en-US">
+  <title>How to synchronize fault-tolerant event streaming</title>
+  <shortdesc>This concept topic explains the principles behind fault-tolerant event streaming and how to synchronize it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>Partitioning strategy directly impacts query performance at scale. Choose partition keys that distribute load evenly and avoid hot spots in the storage layer.</p>
+  </conbody>
+</concept>

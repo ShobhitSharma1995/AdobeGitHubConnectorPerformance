@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept-c8l19e5u-017803" xml:lang="en-US">
+  <title>Ci/cd pipelines upgrade reference</title>
+  <shortdesc>This concept topic explains the principles behind resilient CI/CD pipelines and how to upgrade it effectively in production environments.</shortdesc>
+  <conbody>
+    <p>The configuration requires careful attention to resource limits and timeout values. Incorrect settings may lead to degraded throughput or connection pool exhaustion under sustained load conditions.</p>
+  </conbody>
+</concept>
